@@ -64,7 +64,7 @@ export default class DomManipulation {
 		const remains = this.#numbers.remainList
 		const index = this.#numbers.generateRandomNumber(remains.length)
 		const number = remains[index]
-		if (number === undefined) throw new Error("No numbers remain!")
+		if (number === undefined) throw new Error("番号が残っていません")
 		return {index, number, remains}
 	}
 

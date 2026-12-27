@@ -3,7 +3,7 @@ import DomManipulation from "./domManipulation.ts"
 const queryAs = <T extends Element>(selector: string, ctor: abstract new (...args: never[]) => T): T => {
 	const el = document.querySelector(selector)
 	if (el instanceof ctor) return el
-	throw new Error(`Check the ID: ${selector}`)
+	throw new Error(`要素が見つからないか、種類が違います: ${selector}`)
 }
 
 const startButton = queryAs("#start-button", HTMLButtonElement)

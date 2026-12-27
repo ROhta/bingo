@@ -42,7 +42,7 @@ export default class NumberList {
 	}
 
 	resetLists(): void {
-		this.remainList = Array.from({length: this.#maxBingoNumber - this.#minBingoNumber + 1}, (_, i) => i + this.#minBingoNumber)
 		this.historyList = []
+		this.remainList = Array.from({length: this.#maxBingoNumber - this.#minBingoNumber + 1}, (_, i) => i + this.#minBingoNumber)
 	}
 }
