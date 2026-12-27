@@ -38,14 +38,7 @@ jobs:
         run: |
           set -x
           docker run --rm -v "$(pwd):$(pwd)" -w "$(pwd)" rhysd/actionlint:1.7.12
-      # node / pnpm のバージョンは mise.toml を SSoT とする。apm は CI で不要なので install 対象外。
-      # mise 本体の版は pnpm の aqua アセット解決に影響する実績があるため version をピンする。
-      - uses: jdx/mise-action@f5be966e4a917d54244728e6a5fdcd1d93a35e6c # v5.2.6
-        with:
-          version: 2026.6.1
-          install_args: "node pnpm"
-      - name: Install Dependencies
-        run: pnpm i --frozen-lockfile
+      - uses: ROhta/apm-config/.github/actions/setup-node-pnpm@d9acfd6e44e473b4a84aab1bd569592bec21fe6b
       - name: Build
         run: pnpm run build
       - name: Clean Up

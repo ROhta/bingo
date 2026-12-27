@@ -10,10 +10,9 @@ AI エージェント向け指示と人間用ドキュメントを共通化し�
 
 | ファイル                                                                                              | 内容                                                         |
 | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| [`setup`](https://github.com/ROhta/bingo/blob/main/.apm/instructions/setup.instructions.md)           | 本番環境・ローカル環境構築手順                               |
+| [`setup`](https://github.com/ROhta/bingo/blob/main/.apm/instructions/setup.instructions.md)           | 本番環境・ビルド方法・起動手順                               |
 | [`typescript`](https://github.com/ROhta/bingo/blob/main/.apm/instructions/typescript.instructions.md) | TypeScript 実装の責務分担と履歴永続化方針                    |
 | [`styling`](https://github.com/ROhta/bingo/blob/main/.apm/instructions/styling.instructions.md)       | スタイリング方針 (Bootstrap5 / Google Fonts)                 |
-| [`lint`](https://github.com/ROhta/bingo/blob/main/.apm/instructions/lint.instructions.md)             | Lint・整形ツールと `tsconfig` 方針                           |
 | [`github-ops`](https://github.com/ROhta/bingo/blob/main/.apm/instructions/github-ops.instructions.md) | GitHub Actions・セキュリティ・リリースノート・コードオーナー |
 
 ### context

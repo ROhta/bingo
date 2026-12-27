@@ -11,21 +11,22 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294 # v5.0.0
+      - uses: ROhta/apm-config/.github/actions/dependency-review@d9acfd6e44e473b4a84aab1bd569592bec21fe6b
   Build-Check:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     permissions: {}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      # node / pnpm のバージョンは mise.toml を SSoT とする。apm は CI で不要なので install 対象外。
-      # mise 本体の版は pnpm の aqua アセット解決に影響する実績があるため version をピンする。
-      - uses: jdx/mise-action@f5be966e4a917d54244728e6a5fdcd1d93a35e6c # v5.2.6
-        with:
-          version: 2026.6.1
-          install_args: "node pnpm"
-      - name: Install Dependencies
-        run: pnpm i --frozen-lockfile
+      - uses: ROhta/apm-config/.github/actions/setup-node-pnpm@d9acfd6e44e473b4a84aab1bd569592bec21fe6b
+      - name: Check
+        run: pnpm run check
       - name: Build
         run: pnpm run build
+  # 必須チェックを設定していないため、検証ジョブの成功を needs で待ってから自動マージする
+  Auto-merge:
+    needs: [Dependency-Review, Build-Check]
+    permissions:
+      contents: write
+      pull-requests: write
+    uses: ROhta/apm-config/.github/workflows/reusable-dependabot-merge.yml@d9acfd6e44e473b4a84aab1bd569592bec21fe6b

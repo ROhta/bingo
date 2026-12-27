@@ -13,5 +13,5 @@ dependencies:
   mcp: []
   apm:
     - ROhta/apm-config/base#main
+    - ROhta/apm-config/typescript#main
     - ROhta/apm-config/mcp-toolkit#main
-    - github/awesome-copilot/instructions/code-review-generic.instructions.md#83fe668a7c8a5eeed990af7b8e19bda8d73c120d

@@ -1,23 +1,17 @@
 {
-	"extends": "@tsconfig/strictest/tsconfig.json",
+	"extends": "@rohta/toolchain-config/tsconfig.json",
 	"compilerOptions": {
-		"target": "es2025",
 		"module": "esnext",
 		"moduleResolution": "bundler",
 		"rootDir": "./src/ts",
 		"outDir": "src/js",
 		"sourceMap": true,
-		"declaration": true,
 		"declarationMap": true,
 		"removeComments": true,
 		"noEmitOnError": true,
 		"resolveJsonModule": true,
-		"erasableSyntaxOnly": true,
-		"verbatimModuleSyntax": true,
 		"rewriteRelativeImportExtensions": true,
-		"isolatedDeclarations": true,
-		"allowJs": false,
-		"moduleDetection": "force"
+		"isolatedDeclarations": true
 	},
 	"include": ["src/ts/*"],
 	"exclude": ["node_modules"]
