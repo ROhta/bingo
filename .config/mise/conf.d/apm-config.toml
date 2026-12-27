@@ -9,3 +9,15 @@ run = [
 	# 生成日時しか変わらなければ、ロックを元に戻す
 	"test -n \"$(git diff -I '^generated_at:' -- apm.lock.yaml)\" || git restore -- apm.lock.yaml",
 ]
+
+# Vercel は mise.toml を読まず packageManager を使うため、両者のずれを CI で検出する
+[tasks.check-versions]
+description = "package.json の packageManager が mise.toml の pnpm 版と一致することを検証する"
+run = '''
+want="pnpm@$(mise config get tools.pnpm)"
+found="$(git grep '"packageManager"' -- '*package.json')"
+if echo "$found" | grep -vF "\"$want\"" >&2; then
+  echo "mise.toml の $want と一致しない" >&2
+  exit 1
+fi
+'''

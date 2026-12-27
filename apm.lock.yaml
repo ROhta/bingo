@@ -1,5 +1,5 @@
 lockfile_version: '4'
-generated_at: '2026-12-27T06:09:59.025065+00:00'
+generated_at: '2026-12-27T06:37:44.320358+00:00'
 apm_version: 1.0.2
 manifest_targets:
 - claude
@@ -10,9 +10,9 @@ dependencies:
   materialization_repo_url: ROhta/apm-config
   name: apm-config-base
   host: github.com
-  resolved_commit: 9f32a707dfbbc90b879b1a23acb1c5f92474fbc1
+  resolved_commit: 4959d9300becf6273d2cf5c11e5ec23386795d76
   resolved_ref: main
-  version: 1.8.1
+  version: 1.9.0
   virtual_path: base
   is_virtual: true
   package_type: apm_package
@@ -46,31 +46,31 @@ dependencies:
   - .github/instructions/toolchain.instructions.md
   deployed_file_hashes:
     .agents/skills/common-files/LICENSE: sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
-    .agents/skills/common-files/SKILL.md: sha256:251ea169ee8139d28512914f24a8b126bd521ecd211abf7184882db2f5d91a9c
+    .agents/skills/common-files/SKILL.md: sha256:f5b61cce5bebd90baddd564a6899dff6551253b77781ff524be66d08837b399a
     .agents/skills/common-files/templates/PULL_REQUEST_TEMPLATE.md: sha256:dd3fa4af47063732b63677a0bca503ffb6cc876e5ee11b5e9b62ac54d33e84ae
     .agents/skills/common-files/templates/copilot-instructions.md: sha256:d3202342e3640bd3377265688df33cc1cbf35a8fb854673f0baa4a4da6d0f3e8
-    .agents/skills/common-files/templates/gitignore-apm.txt: sha256:f4a5c503bf253d134ab976e12f5043958a81e768c8ac6b5c212362150059370c
-    .agents/skills/common-files/templates/mise-apm.toml: sha256:cc454323241dc645d2bc9267e41fb6df5855c5c630f154954e9016727afd98ee
+    .agents/skills/common-files/templates/gitignore-apm.txt: sha256:937b0208f8b79fe914a5f0cd5821451516bae09ba00e3a0fc8c860fccaa854d9
+    .agents/skills/common-files/templates/mise-apm.toml: sha256:85db47f434b560b93cf3ab2a962260a2f81616fc2251175791bf0e7ada4ce62a
     .agents/skills/common-files/templates/release.yml: sha256:47558aedc4697f74039aa200f468dcb292557cc994096a1b5fb5c7a932ca19ce
     .claude/rules/apm-plugins.md: sha256:d4093ff7e36c672533222ffd6b1630b60e928f9f78a02d88e52d4fd82ee53191
-    .claude/rules/toolchain.md: sha256:bbecfcc1bdb4b59d0cf3a244101b7cf7958b7ea633ecdf65aacd71385e4d4956
+    .claude/rules/toolchain.md: sha256:97cf4aa05bc681a243e5f09662f9874b84326047dd0d7fdf1b10b11f59d182c2
     .claude/skills/common-files/LICENSE: sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
-    .claude/skills/common-files/SKILL.md: sha256:251ea169ee8139d28512914f24a8b126bd521ecd211abf7184882db2f5d91a9c
+    .claude/skills/common-files/SKILL.md: sha256:f5b61cce5bebd90baddd564a6899dff6551253b77781ff524be66d08837b399a
     .claude/skills/common-files/templates/PULL_REQUEST_TEMPLATE.md: sha256:dd3fa4af47063732b63677a0bca503ffb6cc876e5ee11b5e9b62ac54d33e84ae
     .claude/skills/common-files/templates/copilot-instructions.md: sha256:d3202342e3640bd3377265688df33cc1cbf35a8fb854673f0baa4a4da6d0f3e8
-    .claude/skills/common-files/templates/gitignore-apm.txt: sha256:f4a5c503bf253d134ab976e12f5043958a81e768c8ac6b5c212362150059370c
-    .claude/skills/common-files/templates/mise-apm.toml: sha256:cc454323241dc645d2bc9267e41fb6df5855c5c630f154954e9016727afd98ee
+    .claude/skills/common-files/templates/gitignore-apm.txt: sha256:937b0208f8b79fe914a5f0cd5821451516bae09ba00e3a0fc8c860fccaa854d9
+    .claude/skills/common-files/templates/mise-apm.toml: sha256:85db47f434b560b93cf3ab2a962260a2f81616fc2251175791bf0e7ada4ce62a
     .claude/skills/common-files/templates/release.yml: sha256:47558aedc4697f74039aa200f468dcb292557cc994096a1b5fb5c7a932ca19ce
     .github/instructions/apm-plugins.instructions.md: sha256:b2d9372eb3117feeedc374b13db952779a7575979481837d402de4b25d250414
-    .github/instructions/apm-workflow.instructions.md: sha256:d57ddc151cfe758c460ae664caa936ef58922468c1118b0410a3140592ce5b94
+    .github/instructions/apm-workflow.instructions.md: sha256:6ff89f7a01f4259e3f971a5828977c25ff374aa725dd53494b51956749461c6c
     .github/instructions/commit-pr.instructions.md: sha256:3b75c6c58b9435e626d3d5d2fdb269e0f9b460ed07a73f6905ab586d45cdf42d
     .github/instructions/dev-workflow.instructions.md: sha256:ee54598c010cd3fb169203338f2b2bed38eee514096019352f9028880580b317
     .github/instructions/language.instructions.md: sha256:18d17cabd53bf121ee02a80acfd67e071e5f3b5523d15f5c156f8a993e831092
     .github/instructions/local-dev-workflow.instructions.md: sha256:25ddc6ab0d641034499bafcfe6f6d669b6185de4dff2293797e7bf93136d5138
     .github/instructions/pr-review.instructions.md: sha256:cc05d4337614b6d10d64d00f0c081d6fb5d508239fe6b4b0fd16b83926ac07f8
     .github/instructions/review-response-loop.instructions.md: sha256:602254403a6890a64a55669472a1549f34e7383b3afb29f0fdb9989b8dfce5f8
-    .github/instructions/toolchain.instructions.md: sha256:6d2e576367b5b151a4ccc447ae24803ad2b58b7ee47faeb743e6ff3548fb8f35
-  content_hash: sha256:33c35149e9bd780a742e1aad35ead25fac9502934b5fcf8ae2621c4b4783cff1
+    .github/instructions/toolchain.instructions.md: sha256:224f5063c7144633b02685a446c65eff1ab4cd17b527bb1532df2d6aa1be5cd3
+  content_hash: sha256:b79fb631556faed7446128263670c95e266f8559223e9469831d835873ab6f9c
   package_targets:
   - claude
   - codex
@@ -87,9 +87,9 @@ dependencies:
   materialization_repo_url: ROhta/apm-config
   name: apm-config-typescript
   host: github.com
-  resolved_commit: 9f32a707dfbbc90b879b1a23acb1c5f92474fbc1
+  resolved_commit: 4959d9300becf6273d2cf5c11e5ec23386795d76
   resolved_ref: main
-  version: 1.0.0
+  version: 1.0.1
   virtual_path: typescript
   is_virtual: true
   package_type: apm_package
@@ -100,10 +100,10 @@ dependencies:
   - .github/instructions/vite-plus.instructions.md
   deployed_file_hashes:
     .claude/rules/typescript-style.md: sha256:c1c8bb6d2966c7242bec8214e6100d8778f996eae53149c6cc4f45dc256c63d2
-    .claude/rules/vite-plus.md: sha256:2452f69e63c7c70ec0d41f4406e932cb34241f49be54c1539b96b3f93fa88a14
+    .claude/rules/vite-plus.md: sha256:5ed192636d1ded77b97e19aa5b78f078367dd9740c43e1a5b8cb5811057d31a6
     .github/instructions/typescript-style.instructions.md: sha256:dfab376cd2f452f5ab869ce87c9357db6972e867f997cd0c14a1189fa801990c
-    .github/instructions/vite-plus.instructions.md: sha256:e2785a07074da730002f7a31328b582d024e562a4357d8457ed253462154290d
-  content_hash: sha256:e8865d8905125bb89e40c035346c28ea3b86894f4a04e14cc91a441b91e43886
+    .github/instructions/vite-plus.instructions.md: sha256:a49eed51fd2c47aeda40f9d76600dffc42153c5c57e375d2ecd34dd87b18845f
+  content_hash: sha256:a9b593d84add9be2ceec917de76b9a5d6567e86cd76cf1047c545a099c89fa73
   package_targets:
   - claude
   - codex
@@ -117,7 +117,7 @@ dependencies:
   materialization_repo_url: ROhta/apm-config
   name: apm-config-mcp-toolkit
   host: github.com
-  resolved_commit: 9f32a707dfbbc90b879b1a23acb1c5f92474fbc1
+  resolved_commit: 4959d9300becf6273d2cf5c11e5ec23386795d76
   resolved_ref: main
   version: 1.5.0
   virtual_path: mcp-toolkit
@@ -677,7 +677,7 @@ deployments:
   owners:
   - rohta/apm-config/base
   active_owner: rohta/apm-config/base
-  content_hash: sha256:bbecfcc1bdb4b59d0cf3a244101b7cf7958b7ea633ecdf65aacd71385e4d4956
+  content_hash: sha256:97cf4aa05bc681a243e5f09662f9874b84326047dd0d7fdf1b10b11f59d182c2
 - kind: project-relative
   target: claude
   value: .claude/rules/typescript-style.md
@@ -695,7 +695,7 @@ deployments:
   owners:
   - rohta/apm-config/typescript
   active_owner: rohta/apm-config/typescript
-  content_hash: sha256:2452f69e63c7c70ec0d41f4406e932cb34241f49be54c1539b96b3f93fa88a14
+  content_hash: sha256:5ed192636d1ded77b97e19aa5b78f078367dd9740c43e1a5b8cb5811057d31a6
 - kind: project-relative
   target: claude
   value: .claude/skills/brainstorming
@@ -812,7 +812,7 @@ deployments:
   owners:
   - rohta/apm-config/base
   active_owner: rohta/apm-config/base
-  content_hash: sha256:251ea169ee8139d28512914f24a8b126bd521ecd211abf7184882db2f5d91a9c
+  content_hash: sha256:f5b61cce5bebd90baddd564a6899dff6551253b77781ff524be66d08837b399a
 - kind: project-relative
   target: claude
   value: .claude/skills/common-files/templates/PULL_REQUEST_TEMPLATE.md
@@ -839,7 +839,7 @@ deployments:
   owners:
   - rohta/apm-config/base
   active_owner: rohta/apm-config/base
-  content_hash: sha256:f4a5c503bf253d134ab976e12f5043958a81e768c8ac6b5c212362150059370c
+  content_hash: sha256:937b0208f8b79fe914a5f0cd5821451516bae09ba00e3a0fc8c860fccaa854d9
 - kind: project-relative
   target: claude
   value: .claude/skills/common-files/templates/mise-apm.toml
@@ -848,7 +848,7 @@ deployments:
   owners:
   - rohta/apm-config/base
   active_owner: rohta/apm-config/base
-  content_hash: sha256:cc454323241dc645d2bc9267e41fb6df5855c5c630f154954e9016727afd98ee
+  content_hash: sha256:85db47f434b560b93cf3ab2a962260a2f81616fc2251175791bf0e7ada4ce62a
 - kind: project-relative
   target: claude
   value: .claude/skills/common-files/templates/release.yml
@@ -1883,7 +1883,7 @@ deployments:
   owners:
   - rohta/apm-config/base
   active_owner: rohta/apm-config/base
-  content_hash: sha256:251ea169ee8139d28512914f24a8b126bd521ecd211abf7184882db2f5d91a9c
+  content_hash: sha256:f5b61cce5bebd90baddd564a6899dff6551253b77781ff524be66d08837b399a
 - kind: project-relative
   target: codex
   value: .agents/skills/common-files/templates/PULL_REQUEST_TEMPLATE.md
@@ -1910,7 +1910,7 @@ deployments:
   owners:
   - rohta/apm-config/base
   active_owner: rohta/apm-config/base
-  content_hash: sha256:f4a5c503bf253d134ab976e12f5043958a81e768c8ac6b5c212362150059370c
+  content_hash: sha256:937b0208f8b79fe914a5f0cd5821451516bae09ba00e3a0fc8c860fccaa854d9
 - kind: project-relative
   target: codex
   value: .agents/skills/common-files/templates/mise-apm.toml
@@ -1919,7 +1919,7 @@ deployments:
   owners:
   - rohta/apm-config/base
   active_owner: rohta/apm-config/base
-  content_hash: sha256:cc454323241dc645d2bc9267e41fb6df5855c5c630f154954e9016727afd98ee
+  content_hash: sha256:85db47f434b560b93cf3ab2a962260a2f81616fc2251175791bf0e7ada4ce62a
 - kind: project-relative
   target: codex
   value: .agents/skills/common-files/templates/release.yml
@@ -2855,7 +2855,7 @@ deployments:
   owners:
   - rohta/apm-config/base
   active_owner: rohta/apm-config/base
-  content_hash: sha256:d57ddc151cfe758c460ae664caa936ef58922468c1118b0410a3140592ce5b94
+  content_hash: sha256:6ff89f7a01f4259e3f971a5828977c25ff374aa725dd53494b51956749461c6c
 - kind: project-relative
   target: copilot
   value: .github/instructions/commit-pr.instructions.md
@@ -2963,7 +2963,7 @@ deployments:
   owners:
   - rohta/apm-config/base
   active_owner: rohta/apm-config/base
-  content_hash: sha256:6d2e576367b5b151a4ccc447ae24803ad2b58b7ee47faeb743e6ff3548fb8f35
+  content_hash: sha256:224f5063c7144633b02685a446c65eff1ab4cd17b527bb1532df2d6aa1be5cd3
 - kind: project-relative
   target: copilot
   value: .github/instructions/typescript-style.instructions.md
@@ -2990,7 +2990,7 @@ deployments:
   owners:
   - rohta/apm-config/typescript
   active_owner: rohta/apm-config/typescript
-  content_hash: sha256:e2785a07074da730002f7a31328b582d024e562a4357d8457ed253462154290d
+  content_hash: sha256:a49eed51fd2c47aeda40f9d76600dffc42153c5c57e375d2ecd34dd87b18845f
 - kind: uri
   target: mcp
   value: chrome-devtools
