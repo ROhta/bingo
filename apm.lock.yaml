@@ -1,5 +1,5 @@
 lockfile_version: '4'
-generated_at: '2026-12-27T04:49:29.550929+00:00'
+generated_at: '2026-12-27T05:18:39.116580+00:00'
 apm_version: 1.0.2
 manifest_targets:
 - claude
@@ -655,7 +655,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:be9aa4deb87cc4fb925d603a147f83d94d10f30ace352de14479ac631cba9f87
+  content_hash: sha256:f37ac51a71f0d81c22afe560d4a8de93d12870647c505bb13cc4a95914421c9a
 - kind: project-relative
   target: claude
   value: .claude/rules/styling.md
@@ -2923,7 +2923,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:18b7bfc9a13bafc72e41856347a8ad2f25cbfd2282f0c9eb89eaac991a8173a3
+  content_hash: sha256:840d1dcc746b4db1479610d4d611ba7e2bf9926dbf3fedb879e7d07042d0d2bc
 - kind: project-relative
   target: copilot
   value: .github/instructions/styling.instructions.md
@@ -3144,10 +3144,10 @@ local_deployed_files:
 - .github/instructions/styling.instructions.md
 - .github/instructions/typescript.instructions.md
 local_deployed_file_hashes:
-  .claude/rules/setup.md: sha256:be9aa4deb87cc4fb925d603a147f83d94d10f30ace352de14479ac631cba9f87
+  .claude/rules/setup.md: sha256:f37ac51a71f0d81c22afe560d4a8de93d12870647c505bb13cc4a95914421c9a
   .claude/rules/styling.md: sha256:f35e25e78afd7a4b65c19104c999e55fbff12112ec4cba10abe55d3d05b36fce
   .github/instructions/feature-spec.instructions.md: sha256:c3d55755804fb28045756b95530efd493513d4e94a08a78323c9fb105e908356
   .github/instructions/github-ops.instructions.md: sha256:ecd0b205409e9ed4c970b3a362fa72065a0f2be1d0b699b1469494f33fa83e6b
-  .github/instructions/setup.instructions.md: sha256:18b7bfc9a13bafc72e41856347a8ad2f25cbfd2282f0c9eb89eaac991a8173a3
+  .github/instructions/setup.instructions.md: sha256:840d1dcc746b4db1479610d4d611ba7e2bf9926dbf3fedb879e7d07042d0d2bc
   .github/instructions/styling.instructions.md: sha256:cfb5373ec78a677e02ba28c87774ac78a172790aae88eae3b23dd7837398d9b1
   .github/instructions/typescript.instructions.md: sha256:eb50e1ca4f5e22c9fc142e8d112f2635016d8fc872beb870f3e9eb333b9dc392

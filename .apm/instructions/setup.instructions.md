@@ -13,7 +13,7 @@ applyTo: "**/{mise.toml,package.json,pnpm-lock.yaml,tsconfig.json,vite.config.ts
 
 ## ビルド
 
-- `tsc -b` で `src/js` へ出力する（GitHub Pages が `src/` をそのまま配信するため `vp build` にはしない）
+- `pnpm run build`（`tsc -b`）で `src/js` へ出力する（GitHub Pages が `src/` をそのまま配信するため `vp build` にはしない）
 
 ## ローカルでの起動
 
