@@ -21,8 +21,8 @@ importers:
         specifier: ^1.0.129
         version: 1.0.129
       '@rohta/toolchain-config':
-        specifier: github:ROhta/apm-config#d9acfd6e44e473b4a84aab1bd569592bec21fe6b&path:/packages/toolchain-config
-        version: https://codeload.github.com/ROhta/apm-config/tar.gz/d9acfd6e44e473b4a84aab1bd569592bec21fe6b#path:/packages/toolchain-config
+        specifier: github:ROhta/apm-config#4959d9300becf6273d2cf5c11e5ec23386795d76&path:/packages/toolchain-config
+        version: https://codeload.github.com/ROhta/apm-config/tar.gz/4959d9300becf6273d2cf5c11e5ec23386795d76#path:/packages/toolchain-config
       http-server:
         specifier: ^14.1.1
         version: 14.1.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
@@ -31,7 +31,7 @@ importers:
         version: 7.1.2
       vite-plus:
         specifier: 'catalog:'
-        version: 1.12.0(@vitest/ui@5.1.2(vitest@5.1.2))(typescript@7.1.2)
+        version: 1.12.0(@vitest/ui@5.1.2)(typescript@7.1.2)
 
 packages:
 
@@ -374,9 +374,9 @@ packages:
   '@polka/url@1.0.0-next.29':
     resolution: {integrity: sha512-wwQAWhWSuHaag8c4q/KN/vCoeOJYshAIvMQwD4GpSb3OiZklFfvAgmj0VCBBImRpuF/aFgIRzllXlVX93Jevww==}
 
-  '@rohta/toolchain-config@https://codeload.github.com/ROhta/apm-config/tar.gz/d9acfd6e44e473b4a84aab1bd569592bec21fe6b#path:/packages/toolchain-config':
-    resolution: {gitHosted: true, integrity: sha512-HbK+QFdw8TjRgFGawomF650ES2GKTBN65z9A6lYEojDmTCMPUyLL4xrxKBtuFk9JePDmNvqb/aXG+I11UAYskw==, path: /packages/toolchain-config, tarball: https://codeload.github.com/ROhta/apm-config/tar.gz/d9acfd6e44e473b4a84aab1bd569592bec21fe6b}
-    version: 1.0.0
+  '@rohta/toolchain-config@https://codeload.github.com/ROhta/apm-config/tar.gz/4959d9300becf6273d2cf5c11e5ec23386795d76#path:/packages/toolchain-config':
+    resolution: {gitHosted: true, integrity: sha512-z2EFOcQ9lsCKog8r+13TkfZxUHpgO2DXz9T28IjEO0bwmSlwx5Ajru6vZXuOvvyUIxG93FxM36mIemQZe5UEXQ==, path: /packages/toolchain-config, tarball: https://codeload.github.com/ROhta/apm-config/tar.gz/4959d9300becf6273d2cf5c11e5ec23386795d76}
+    version: 1.1.0
 
   '@testing-library/dom@10.4.2':
     resolution: {integrity: sha512-yzr2S9HyAIdhz2/6qHgbs665Q7PKVcDF05vsOlHPxG1mo36gKVesdYVeDLnXgfjJ03CrKRk08knc6+E/9m8v2Q==}
@@ -1491,7 +1491,7 @@ snapshots:
 
   '@polka/url@1.0.0-next.29': {}
 
-  '@rohta/toolchain-config@https://codeload.github.com/ROhta/apm-config/tar.gz/d9acfd6e44e473b4a84aab1bd569592bec21fe6b#path:/packages/toolchain-config':
+  '@rohta/toolchain-config@https://codeload.github.com/ROhta/apm-config/tar.gz/4959d9300becf6273d2cf5c11e5ec23386795d76#path:/packages/toolchain-config':
     dependencies:
       '@tsconfig/strictest': 2.0.9
 
@@ -1610,105 +1610,44 @@ snapshots:
   '@typescript/typescript-win32-x64@7.1.2':
     optional: true
 
-  '@vitest/browser-preview@5.1.2(typescript@7.1.2)(vitest@5.1.2)':
+  '@vitest/browser-preview@5.1.2(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))(vitest@5.1.2)':
     dependencies:
       '@testing-library/dom': 10.4.2
       '@testing-library/user-event': 14.6.15(@testing-library/dom@10.4.2)
-      '@vitest/browser': 5.1.2(typescript@7.1.2)(vitest@5.1.2)
-      vitest: 5.1.2(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2(vitest@5.1.2))(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))(typescript@7.1.2)
+      '@vitest/browser': 5.1.2(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))(vitest@5.1.2)
+      vitest: 5.1.2(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))
     transitivePeerDependencies:
-      - '@arethetypeswrong/core'
-      - '@types/node'
-      - '@vitejs/devtools'
-      - '@volar/typescript'
-      - '@vue/language-core'
-      - '@yuku-toolchain/wasm'
       - bufferutil
-      - esbuild
-      - jiti
-      - less
       - msw
-      - publint
-      - sass
-      - sass-embedded
-      - stylus
-      - sugarss
-      - terser
-      - tsx
-      - typescript
-      - unplugin-unused
-      - unrun
       - utf-8-validate
-      - vue-tsc
-      - yaml
+      - vite
 
-  '@vitest/browser@5.1.2(typescript@7.1.2)(vitest@5.1.2)':
+  '@vitest/browser@5.1.2(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))(vitest@5.1.2)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.1.2(typescript@7.1.2)
+      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))
       '@vitest/ui': 5.1.2(vitest@5.1.2)
       '@vitest/utils': 5.1.2
       magic-string: 1.5.3
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2(vitest@5.1.2))(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))(typescript@7.1.2)
+      vitest: 5.1.2(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))
       ws: 8.23.4
     transitivePeerDependencies:
-      - '@arethetypeswrong/core'
-      - '@types/node'
-      - '@vitejs/devtools'
-      - '@volar/typescript'
-      - '@vue/language-core'
-      - '@yuku-toolchain/wasm'
       - bufferutil
-      - esbuild
-      - jiti
-      - less
       - msw
-      - publint
-      - sass
-      - sass-embedded
-      - stylus
-      - sugarss
-      - terser
-      - tsx
-      - typescript
-      - unplugin-unused
-      - unrun
       - utf-8-validate
-      - vue-tsc
-      - yaml
+      - vite
 
-  '@vitest/mocker@5.1.2(typescript@7.1.2)':
+  '@vitest/mocker@5.1.2(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.5.3
+    optionalDependencies:
       vite: '@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2)'
-    transitivePeerDependencies:
-      - '@arethetypeswrong/core'
-      - '@types/node'
-      - '@vitejs/devtools'
-      - '@volar/typescript'
-      - '@vue/language-core'
-      - '@yuku-toolchain/wasm'
-      - esbuild
-      - jiti
-      - less
-      - publint
-      - sass
-      - sass-embedded
-      - stylus
-      - sugarss
-      - terser
-      - tsx
-      - typescript
-      - unplugin-unused
-      - unrun
-      - vue-tsc
-      - yaml
 
   '@vitest/pretty-format@5.1.2':
     dependencies:
@@ -1731,7 +1670,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2(vitest@5.1.2))(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))(typescript@7.1.2)
+      vitest: 5.1.2(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))
 
   '@vitest/utils@5.1.2':
     dependencies:
@@ -2046,7 +1985,7 @@ snapshots:
 
   opener@1.5.2: {}
 
-  oxfmt@0.84.0(vite-plus@1.12.0(@vitest/ui@5.1.2(vitest@5.1.2))(typescript@7.1.2)):
+  oxfmt@0.84.0(vite-plus@1.12.0(@vitest/ui@5.1.2)(typescript@7.1.2)):
     dependencies:
       tinypool: 2.2.0
     optionalDependencies:
@@ -2069,9 +2008,9 @@ snapshots:
       '@oxfmt/binding-win32-arm64-msvc': 0.84.0
       '@oxfmt/binding-win32-ia32-msvc': 0.84.0
       '@oxfmt/binding-win32-x64-msvc': 0.84.0
-      vite-plus: 1.12.0(@vitest/ui@5.1.2(vitest@5.1.2))(typescript@7.1.2)
+      vite-plus: 1.12.0(@vitest/ui@5.1.2)(typescript@7.1.2)
 
-  oxlint@1.99.0(vite-plus@1.12.0(@vitest/ui@5.1.2(vitest@5.1.2))(typescript@7.1.2)):
+  oxlint@1.99.0(vite-plus@1.12.0(@vitest/ui@5.1.2)(typescript@7.1.2)):
     optionalDependencies:
       '@oxlint/binding-android-arm-eabi': 1.99.0
       '@oxlint/binding-android-arm64': 1.99.0
@@ -2092,7 +2031,7 @@ snapshots:
       '@oxlint/binding-win32-arm64-msvc': 1.99.0
       '@oxlint/binding-win32-ia32-msvc': 1.99.0
       '@oxlint/binding-win32-x64-msvc': 1.99.0
-      vite-plus: 1.12.0(@vitest/ui@5.1.2(vitest@5.1.2))(typescript@7.1.2)
+      vite-plus: 1.12.0(@vitest/ui@5.1.2)(typescript@7.1.2)
 
   pathe@2.0.3: {}
 
@@ -2234,23 +2173,23 @@ snapshots:
 
   url-join@4.0.1: {}
 
-  vite-plus@1.12.0(@vitest/ui@5.1.2(vitest@5.1.2))(typescript@7.1.2):
+  vite-plus@1.12.0(@vitest/ui@5.1.2)(typescript@7.1.2):
     dependencies:
       '@oxc-project/runtime': 0.163.0
       '@oxc-project/types': 0.163.0
       '@oxlint/plugins': 1.99.0
-      '@vitest/browser': 5.1.2(typescript@7.1.2)(vitest@5.1.2)
-      '@vitest/browser-preview': 5.1.2(typescript@7.1.2)(vitest@5.1.2)
-      '@vitest/mocker': 5.1.2(typescript@7.1.2)
+      '@vitest/browser': 5.1.2(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))(vitest@5.1.2)
+      '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))(vitest@5.1.2)
+      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))
       '@vitest/pretty-format': 5.1.2
       '@vitest/snapshot': 5.1.2
       '@vitest/spy': 5.1.2
       '@vitest/utils': 5.1.2
-      oxfmt: 0.84.0(vite-plus@1.12.0(@vitest/ui@5.1.2(vitest@5.1.2))(typescript@7.1.2))
-      oxlint: 1.99.0(vite-plus@1.12.0(@vitest/ui@5.1.2(vitest@5.1.2))(typescript@7.1.2))
+      oxfmt: 0.84.0(vite-plus@1.12.0(@vitest/ui@5.1.2)(typescript@7.1.2))
+      oxlint: 1.99.0(vite-plus@1.12.0(@vitest/ui@5.1.2)(typescript@7.1.2))
       tsrs: 7.1.0
       vite: '@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2)'
-      vitest: 5.1.2(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2(vitest@5.1.2))(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))(typescript@7.1.2)
+      vitest: 5.1.2(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))
     optionalDependencies:
       '@voidzero-dev/vite-plus-darwin-arm64': 1.12.0
       '@voidzero-dev/vite-plus-darwin-x64': 1.12.0
@@ -2296,10 +2235,10 @@ snapshots:
       - vue-tsc
       - yaml
 
-  vitest@5.1.2(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2(vitest@5.1.2))(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))(typescript@7.1.2):
+  vitest@5.1.2(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(typescript@7.1.2)
+      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -2313,30 +2252,10 @@ snapshots:
       vite: '@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2)'
       why-is-node-running: 3.2.1
     optionalDependencies:
-      '@vitest/browser-preview': 5.1.2(typescript@7.1.2)(vitest@5.1.2)
+      '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.5000(typescript@7.1.2))(vitest@5.1.2)
       '@vitest/ui': 5.1.2(vitest@5.1.2)
     transitivePeerDependencies:
-      - '@arethetypeswrong/core'
-      - '@vitejs/devtools'
-      - '@volar/typescript'
-      - '@vue/language-core'
-      - '@yuku-toolchain/wasm'
-      - esbuild
-      - jiti
-      - less
       - msw
-      - publint
-      - sass
-      - sass-embedded
-      - stylus
-      - sugarss
-      - terser
-      - tsx
-      - typescript
-      - unplugin-unused
-      - unrun
-      - vue-tsc
-      - yaml
 
   whatwg-encoding@2.0.0:
     dependencies:

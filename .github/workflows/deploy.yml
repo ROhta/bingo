@@ -34,7 +34,7 @@ jobs:
         run: |
           set -x
           docker run --rm -v "$(pwd):$(pwd)" -w "$(pwd)" rhysd/actionlint:1.7.12
-      - uses: ROhta/apm-config/.github/actions/setup-node-pnpm@230cb15b4e3262a38d11835be7193e08b9db8224
+      - uses: ROhta/apm-config/.github/actions/setup-node-pnpm@4959d9300becf6273d2cf5c11e5ec23386795d76
       - name: Build
         run: pnpm run build
       - name: Clean Up
