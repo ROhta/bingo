@@ -1,0 +1,11 @@
+# ROhta/apm-config から同期する。直すときは apm-config のひな形を編集する
+[tasks.apm-sync]
+description = "apm の生成物と apm.lock.yaml を最新の指示に合わせる"
+run = [
+	"apm install --no-frozen",
+	"apm compile",
+	# compile で AGENTS.md に入った指示を .claude/rules/ とロックから外す
+	"apm install --no-frozen",
+	# 生成日時しか変わらなければ、ロックを元に戻す
+	"test -n \"$(git diff -I '^generated_at:' -- apm.lock.yaml)\" || git restore -- apm.lock.yaml",
+]
