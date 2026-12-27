@@ -23,7 +23,7 @@ jobs:
         run: pnpm run check
       - name: Build
         run: pnpm run build
-  # 必須チェックを設定していないため、検証ジョブの成功を needs で待ってから自動マージする
+  # 必須チェックを設定していないため、検証ジョブの成功を needs で待ってから自動マージする。
   Auto-merge:
     needs: [Dependency-Review, Build-Check]
     permissions:
