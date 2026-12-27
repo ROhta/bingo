@@ -1,6 +1,10 @@
-lockfile_version: '1'
-generated_at: '2026-11-03T14:04:26.590180+00:00'
-apm_version: 0.35.0
+lockfile_version: '4'
+generated_at: '2026-12-27T03:38:45.253378+00:00'
+apm_version: 1.0.2
+manifest_targets:
+- claude
+- codex
+- copilot
 dependencies:
 - repo_url: github/awesome-copilot
   name: awesome-copilot-code-review-generic
@@ -12,30 +16,22 @@ dependencies:
   is_virtual: true
   package_type: apm_package
   deployed_files:
-  - .claude/rules/code-review-generic.md
   - .github/instructions/code-review-generic.instructions.md
   deployed_file_hashes:
-    .claude/rules/code-review-generic.md: sha256:438a95faf5d7e0c1d52f0be55ca6d751a133a30f07cd95f09390803635267e5d
     .github/instructions/code-review-generic.instructions.md: sha256:e6917309e3e986cde1650768cc871f54e5d054e90c4518afb5c937941ee212a9
-  content_hash: sha256:31212689590950d38ab751ad947ac94078ec57eb71a497c5b126135bc05dc7e1
+  content_hash: sha256:eb69ca8b2fe0e19d36f0bb8760ef846a1c5395b1f8896e96a12e85433039625c
 - repo_url: rohta/apm-config
   materialization_repo_url: ROhta/apm-config
   name: apm-config-base
   host: github.com
-  resolved_commit: 1fe3518a3b05ae4c68db4ed91608cb446eea8e14
+  resolved_commit: 6d19560d9b271f86709be733fc4d84cfd0a5a038
   resolved_ref: main
-  version: 1.4.9
+  version: 1.5.0
   virtual_path: base
   is_virtual: true
   package_type: apm_package
   deployed_files:
   - .claude/rules/apm-plugins.md
-  - .claude/rules/apm-workflow.md
-  - .claude/rules/dev-workflow.md
-  - .claude/rules/language.md
-  - .claude/rules/local-dev-workflow.md
-  - .claude/rules/pr-review.md
-  - .claude/rules/review-response-loop.md
   - .github/instructions/apm-plugins.instructions.md
   - .github/instructions/apm-workflow.instructions.md
   - .github/instructions/dev-workflow.instructions.md
@@ -44,29 +40,31 @@ dependencies:
   - .github/instructions/pr-review.instructions.md
   - .github/instructions/review-response-loop.instructions.md
   deployed_file_hashes:
-    .claude/rules/apm-plugins.md: sha256:f95b68647254d211907f7b0bcb3a301282feb0f3ac43cea7c6583ecadfa856a3
-    .claude/rules/apm-workflow.md: sha256:cdb9f1958cd387f408f29f830b985a28bf33b0de9db8a0831530a7e528ef278e
-    .claude/rules/dev-workflow.md: sha256:3ed61551aa57fdbb638f4081bbdd2606f4b6b16fef86e5dc23c94adc4df6db32
-    .claude/rules/language.md: sha256:ba3ab130598d94ac7e96e60a393f3d0fd9a00e69a3a6db7415690a53f5aea8ff
-    .claude/rules/local-dev-workflow.md: sha256:273b4a5ed434d389125bd3386a1a212d6b707fbf27892da38b28512fd8d25048
-    .claude/rules/pr-review.md: sha256:a641b7cf37e1d054e09509311d21f5ce3bdaf96ff238159a8650676740bc00e8
-    .claude/rules/review-response-loop.md: sha256:8a403e07e2e29b7acc7309e83381e990c7d72ea417b3ab2bf4b405144701fea1
-    .github/instructions/apm-plugins.instructions.md: sha256:8698c902bcb3e82c4f6078b43d41b6fe704dd59fa6978e041ff33802c7668f85
-    .github/instructions/apm-workflow.instructions.md: sha256:4ba7dc2ffbe45c2d319b6f855f86c55f5ef5778c715d149caab84231b0f2555c
+    .claude/rules/apm-plugins.md: sha256:d4093ff7e36c672533222ffd6b1630b60e928f9f78a02d88e52d4fd82ee53191
+    .github/instructions/apm-plugins.instructions.md: sha256:b2d9372eb3117feeedc374b13db952779a7575979481837d402de4b25d250414
+    .github/instructions/apm-workflow.instructions.md: sha256:a77fca7526587d384376917c7fcb29b37b7230ec3a479ab4b0db0e47df900ef6
     .github/instructions/dev-workflow.instructions.md: sha256:ee54598c010cd3fb169203338f2b2bed38eee514096019352f9028880580b317
     .github/instructions/language.instructions.md: sha256:18d17cabd53bf121ee02a80acfd67e071e5f3b5523d15f5c156f8a993e831092
-    .github/instructions/local-dev-workflow.instructions.md: sha256:f5a8670f7b7d6a0b23bac1443948fd472551cf5ef44ffab853048076dfd38f6d
+    .github/instructions/local-dev-workflow.instructions.md: sha256:6cd6b154618cf432f0f8bfc14e6244230567a89a03df9937946f2197d4dd9031
     .github/instructions/pr-review.instructions.md: sha256:245fe9b9e85f80e89b0872c985a45a96983032d12dd705a42ff7542f66fd244f
     .github/instructions/review-response-loop.instructions.md: sha256:602254403a6890a64a55669472a1549f34e7383b3afb29f0fdb9989b8dfce5f8
-  content_hash: sha256:4198377bed6c3f3c55b5986649dfb6dbccb6cc04769d6e36117d520f1465b979
+  content_hash: sha256:4bc38e945d0a64eb29ae57c4a23e511d591ad916fcfd1b2acc17410d0b7b5c8c
+  package_targets:
+  - claude
+  - codex
+  - copilot
   declared_license: GPL-3.0-or-later
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
 - repo_url: rohta/apm-config
   materialization_repo_url: ROhta/apm-config
   name: apm-config-mcp-toolkit
   host: github.com
-  resolved_commit: 1fe3518a3b05ae4c68db4ed91608cb446eea8e14
+  resolved_commit: 6d19560d9b271f86709be733fc4d84cfd0a5a038
   resolved_ref: main
-  version: 1.4.0
+  version: 1.5.0
   virtual_path: mcp-toolkit
   is_virtual: true
   package_type: apm_package
@@ -74,21 +72,32 @@ dependencies:
   - .claude/rules/mcp-servers.md
   - .github/instructions/mcp-servers.instructions.md
   deployed_file_hashes:
-    .claude/rules/mcp-servers.md: sha256:8918fe6983e0d1c675400b050db61492892ca5c5a781f50152d25afefffd7829
-    .github/instructions/mcp-servers.instructions.md: sha256:2373bbfa83fd487cc1ce6917697fa35e2f7f813731e706c5d45c72f95a513a96
-  content_hash: sha256:38a932f04f1db4466bf98e8c142fe08f589460191c3e12078b99616afcca270a
+    .claude/rules/mcp-servers.md: sha256:9d854e0e95de12a7eda29a2c4476a63d41c55960d4ea4cb7502ca08554bcfbee
+    .github/instructions/mcp-servers.instructions.md: sha256:ff63204bbf7f2501aad5fb9fd25fa5985eb6323758e66010479762c90f60ab53
+  content_hash: sha256:c8ce44d9172733f9818d5bd0fdf928ea5dff1a88c9c591023272f9b3d2f017b6
+  package_targets:
+  - claude
+  - codex
+  - copilot
   declared_license: GPL-3.0-or-later
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
 - repo_url: obra/superpowers
   name: superpowers
   host: github.com
-  resolved_commit: 2ce8aa15d05bd57213e6f746f953aafb7ded7a8b
-  resolved_ref: 2ce8aa15d05bd57213e6f746f953aafb7ded7a8b
-  version: 7.0.1
+  resolved_commit: 522986dabe61efd8bee711a6ffe30df679cf6195
+  resolved_ref: 522986dabe61efd8bee711a6ffe30df679cf6195
+  version: unknown
+  virtual_path: skills
+  is_virtual: true
   depth: 2
-  resolved_by: ROhta/apm-config
-  package_type: marketplace_plugin
+  resolved_by: rohta/apm-config
+  package_type: skill_bundle
   deployed_files:
   - .agents/skills/brainstorming
+  - .agents/skills/brainstorming/LICENSE
   - .agents/skills/brainstorming/SKILL.md
   - .agents/skills/brainstorming/builder-check-prompt.md
   - .agents/skills/brainstorming/scripts/frame-template.html
@@ -98,6 +107,7 @@ dependencies:
   - .agents/skills/brainstorming/scripts/stop-server.sh
   - .agents/skills/brainstorming/visual-companion.md
   - .agents/skills/diagnosing-superpowers
+  - .agents/skills/diagnosing-superpowers/LICENSE
   - .agents/skills/diagnosing-superpowers/SKILL.md
   - .agents/skills/diagnosing-superpowers/prompts/analyst-common.md
   - .agents/skills/diagnosing-superpowers/prompts/cost-and-time.md
@@ -119,23 +129,30 @@ dependencies:
   - .agents/skills/diagnosing-superpowers/templates/issue.md
   - .agents/skills/diagnosing-superpowers/templates/report.md
   - .agents/skills/dispatching-parallel-agents
+  - .agents/skills/dispatching-parallel-agents/LICENSE
   - .agents/skills/dispatching-parallel-agents/SKILL.md
   - .agents/skills/executing-plans
+  - .agents/skills/executing-plans/LICENSE
   - .agents/skills/executing-plans/SKILL.md
   - .agents/skills/executing-plans/scripts/task-done
   - .agents/skills/executing-plans/scripts/task-start
   - .agents/skills/finishing-a-development-branch
+  - .agents/skills/finishing-a-development-branch/LICENSE
   - .agents/skills/finishing-a-development-branch/SKILL.md
   - .agents/skills/receiving-code-review
+  - .agents/skills/receiving-code-review/LICENSE
   - .agents/skills/receiving-code-review/SKILL.md
   - .agents/skills/requesting-code-review
+  - .agents/skills/requesting-code-review/LICENSE
   - .agents/skills/requesting-code-review/SKILL.md
   - .agents/skills/requesting-code-review/code-reviewer.md
   - .agents/skills/subagent-driven-development
+  - .agents/skills/subagent-driven-development/LICENSE
   - .agents/skills/subagent-driven-development/SKILL.md
   - .agents/skills/subagent-driven-development/implementer-prompt.md
   - .agents/skills/subagent-driven-development/re-review-prompt.md
   - .agents/skills/subagent-driven-development/references/batching.md
+  - .agents/skills/subagent-driven-development/references/branch-guard.md
   - .agents/skills/subagent-driven-development/references/cannot-verify.md
   - .agents/skills/subagent-driven-development/references/final-review.md
   - .agents/skills/subagent-driven-development/references/fix-loop.md
@@ -143,28 +160,27 @@ dependencies:
   - .agents/skills/subagent-driven-development/references/preflight.md
   - .agents/skills/subagent-driven-development/references/resuming.md
   - .agents/skills/subagent-driven-development/scripts/review-package
+  - .agents/skills/subagent-driven-development/scripts/sdd-repo
   - .agents/skills/subagent-driven-development/scripts/sdd-workspace
   - .agents/skills/subagent-driven-development/scripts/task-brief
   - .agents/skills/subagent-driven-development/task-reviewer-prompt.md
   - .agents/skills/systematic-debugging
-  - .agents/skills/systematic-debugging/CREATION-LOG.md
+  - .agents/skills/systematic-debugging/LICENSE
   - .agents/skills/systematic-debugging/SKILL.md
   - .agents/skills/systematic-debugging/condition-based-waiting-example.ts
   - .agents/skills/systematic-debugging/condition-based-waiting.md
   - .agents/skills/systematic-debugging/defense-in-depth.md
   - .agents/skills/systematic-debugging/find-polluter.sh
   - .agents/skills/systematic-debugging/root-cause-tracing.md
-  - .agents/skills/systematic-debugging/test-academic.md
-  - .agents/skills/systematic-debugging/test-pressure-1.md
-  - .agents/skills/systematic-debugging/test-pressure-2.md
-  - .agents/skills/systematic-debugging/test-pressure-3.md
   - .agents/skills/test-driven-development
+  - .agents/skills/test-driven-development/LICENSE
   - .agents/skills/test-driven-development/SKILL.md
-  - .agents/skills/test-driven-development/testing-anti-patterns.md
   - .agents/skills/test-driven-development/writing-good-tests.md
   - .agents/skills/using-git-worktrees
+  - .agents/skills/using-git-worktrees/LICENSE
   - .agents/skills/using-git-worktrees/SKILL.md
   - .agents/skills/using-superpowers
+  - .agents/skills/using-superpowers/LICENSE
   - .agents/skills/using-superpowers/SKILL.md
   - .agents/skills/using-superpowers/references/antigravity-tools.md
   - .agents/skills/using-superpowers/references/claude-code-tools.md
@@ -174,10 +190,13 @@ dependencies:
   - .agents/skills/using-superpowers/references/muse-tools.md
   - .agents/skills/using-superpowers/references/pi-tools.md
   - .agents/skills/verification-before-completion
+  - .agents/skills/verification-before-completion/LICENSE
   - .agents/skills/verification-before-completion/SKILL.md
   - .agents/skills/writing-plans
+  - .agents/skills/writing-plans/LICENSE
   - .agents/skills/writing-plans/SKILL.md
   - .agents/skills/writing-skills
+  - .agents/skills/writing-skills/LICENSE
   - .agents/skills/writing-skills/SKILL.md
   - .agents/skills/writing-skills/references/CLAUDE_MD_TESTING.md
   - .agents/skills/writing-skills/references/anthropic-best-practices.md
@@ -188,9 +207,8 @@ dependencies:
   - .agents/skills/writing-skills/references/persuasion-principles.md
   - .agents/skills/writing-skills/references/testing-skills-with-subagents.md
   - .agents/skills/writing-skills/render-graphs.js
-  - .claude/hooks/superpowers/hooks/run-hook.cmd
-  - .claude/hooks/superpowers/hooks/session-start
   - .claude/skills/brainstorming
+  - .claude/skills/brainstorming/LICENSE
   - .claude/skills/brainstorming/SKILL.md
   - .claude/skills/brainstorming/builder-check-prompt.md
   - .claude/skills/brainstorming/scripts/frame-template.html
@@ -200,6 +218,7 @@ dependencies:
   - .claude/skills/brainstorming/scripts/stop-server.sh
   - .claude/skills/brainstorming/visual-companion.md
   - .claude/skills/diagnosing-superpowers
+  - .claude/skills/diagnosing-superpowers/LICENSE
   - .claude/skills/diagnosing-superpowers/SKILL.md
   - .claude/skills/diagnosing-superpowers/prompts/analyst-common.md
   - .claude/skills/diagnosing-superpowers/prompts/cost-and-time.md
@@ -221,23 +240,30 @@ dependencies:
   - .claude/skills/diagnosing-superpowers/templates/issue.md
   - .claude/skills/diagnosing-superpowers/templates/report.md
   - .claude/skills/dispatching-parallel-agents
+  - .claude/skills/dispatching-parallel-agents/LICENSE
   - .claude/skills/dispatching-parallel-agents/SKILL.md
   - .claude/skills/executing-plans
+  - .claude/skills/executing-plans/LICENSE
   - .claude/skills/executing-plans/SKILL.md
   - .claude/skills/executing-plans/scripts/task-done
   - .claude/skills/executing-plans/scripts/task-start
   - .claude/skills/finishing-a-development-branch
+  - .claude/skills/finishing-a-development-branch/LICENSE
   - .claude/skills/finishing-a-development-branch/SKILL.md
   - .claude/skills/receiving-code-review
+  - .claude/skills/receiving-code-review/LICENSE
   - .claude/skills/receiving-code-review/SKILL.md
   - .claude/skills/requesting-code-review
+  - .claude/skills/requesting-code-review/LICENSE
   - .claude/skills/requesting-code-review/SKILL.md
   - .claude/skills/requesting-code-review/code-reviewer.md
   - .claude/skills/subagent-driven-development
+  - .claude/skills/subagent-driven-development/LICENSE
   - .claude/skills/subagent-driven-development/SKILL.md
   - .claude/skills/subagent-driven-development/implementer-prompt.md
   - .claude/skills/subagent-driven-development/re-review-prompt.md
   - .claude/skills/subagent-driven-development/references/batching.md
+  - .claude/skills/subagent-driven-development/references/branch-guard.md
   - .claude/skills/subagent-driven-development/references/cannot-verify.md
   - .claude/skills/subagent-driven-development/references/final-review.md
   - .claude/skills/subagent-driven-development/references/fix-loop.md
@@ -245,27 +271,27 @@ dependencies:
   - .claude/skills/subagent-driven-development/references/preflight.md
   - .claude/skills/subagent-driven-development/references/resuming.md
   - .claude/skills/subagent-driven-development/scripts/review-package
+  - .claude/skills/subagent-driven-development/scripts/sdd-repo
   - .claude/skills/subagent-driven-development/scripts/sdd-workspace
   - .claude/skills/subagent-driven-development/scripts/task-brief
   - .claude/skills/subagent-driven-development/task-reviewer-prompt.md
   - .claude/skills/systematic-debugging
-  - .claude/skills/systematic-debugging/CREATION-LOG.md
+  - .claude/skills/systematic-debugging/LICENSE
   - .claude/skills/systematic-debugging/SKILL.md
   - .claude/skills/systematic-debugging/condition-based-waiting-example.ts
   - .claude/skills/systematic-debugging/condition-based-waiting.md
   - .claude/skills/systematic-debugging/defense-in-depth.md
   - .claude/skills/systematic-debugging/find-polluter.sh
   - .claude/skills/systematic-debugging/root-cause-tracing.md
-  - .claude/skills/systematic-debugging/test-academic.md
-  - .claude/skills/systematic-debugging/test-pressure-1.md
-  - .claude/skills/systematic-debugging/test-pressure-2.md
-  - .claude/skills/systematic-debugging/test-pressure-3.md
   - .claude/skills/test-driven-development
+  - .claude/skills/test-driven-development/LICENSE
   - .claude/skills/test-driven-development/SKILL.md
   - .claude/skills/test-driven-development/writing-good-tests.md
   - .claude/skills/using-git-worktrees
+  - .claude/skills/using-git-worktrees/LICENSE
   - .claude/skills/using-git-worktrees/SKILL.md
   - .claude/skills/using-superpowers
+  - .claude/skills/using-superpowers/LICENSE
   - .claude/skills/using-superpowers/SKILL.md
   - .claude/skills/using-superpowers/references/antigravity-tools.md
   - .claude/skills/using-superpowers/references/claude-code-tools.md
@@ -275,10 +301,13 @@ dependencies:
   - .claude/skills/using-superpowers/references/muse-tools.md
   - .claude/skills/using-superpowers/references/pi-tools.md
   - .claude/skills/verification-before-completion
+  - .claude/skills/verification-before-completion/LICENSE
   - .claude/skills/verification-before-completion/SKILL.md
   - .claude/skills/writing-plans
+  - .claude/skills/writing-plans/LICENSE
   - .claude/skills/writing-plans/SKILL.md
   - .claude/skills/writing-skills
+  - .claude/skills/writing-skills/LICENSE
   - .claude/skills/writing-skills/SKILL.md
   - .claude/skills/writing-skills/references/CLAUDE_MD_TESTING.md
   - .claude/skills/writing-skills/references/anthropic-best-practices.md
@@ -289,218 +318,266 @@ dependencies:
   - .claude/skills/writing-skills/references/persuasion-principles.md
   - .claude/skills/writing-skills/references/testing-skills-with-subagents.md
   - .claude/skills/writing-skills/render-graphs.js
-  - .codex/hooks/superpowers/hooks/run-hook.cmd
-  - .codex/hooks/superpowers/hooks/session-start
-  - .github/hooks/scripts/superpowers/hooks/run-hook.cmd
-  - .github/hooks/scripts/superpowers/hooks/session-start
-  - .github/hooks/superpowers-hooks.json
   deployed_file_hashes:
-    .agents/skills/brainstorming/SKILL.md: sha256:61a7ef918652108c76a3fd01e02dd92d39996c6b46d4cb2819cbd03f6c45e46a
+    .agents/skills/brainstorming/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .agents/skills/brainstorming/SKILL.md: sha256:76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3
     .agents/skills/brainstorming/builder-check-prompt.md: sha256:36d51a4723d6f0a3ce5811a0ea3b3a8424f07533947e1355f5d8cb8cce40c55e
-    .agents/skills/brainstorming/scripts/frame-template.html: sha256:6a8a4e58bd6a44b904e2e3c57de774481d909204597e1498de53f1b2fecc4c4e
-    .agents/skills/brainstorming/scripts/helper.js: sha256:43c6d69954a46ec34a2a262bcc62a9a7e83e839c739f199cb72646d397c686e3
+    .agents/skills/brainstorming/scripts/frame-template.html: sha256:82b828d8cb1551238550355eff264e065482272961457e226598b25f9fb9cf0a
+    .agents/skills/brainstorming/scripts/helper.js: sha256:e295414bfd3e8c96fa8b805bdff987d07df32499506bc371b91b67b89b89d7c3
     .agents/skills/brainstorming/scripts/server.cjs: sha256:763abf96510e0b892a1141397b31aa82ef900cf87ed34dde94bc8782baf4a7ca
-    .agents/skills/brainstorming/scripts/start-server.sh: sha256:a4e5ae84275bcaacd2f84345afeabe59cf7b00ba080e123da7cc1fb226f12847
+    .agents/skills/brainstorming/scripts/start-server.sh: sha256:e017fb924d456497e1ebc903dd59e8f06dfaef922b436e5bd02f9c128b7a5048
     .agents/skills/brainstorming/scripts/stop-server.sh: sha256:0b5ccbbd57f62d3ed88993f7940b5ee0e5c0fc9b21c550c623da4f6292e47daf
-    .agents/skills/brainstorming/visual-companion.md: sha256:6ffcb038b53254bd31debaa15e12dcd4ff24bd63d690e0b644ac6396701cf2e2
-    .agents/skills/diagnosing-superpowers/SKILL.md: sha256:3143de8695c5a2d63e8b1675f33837578076f464deb127c2ebdd0b46fceef886
-    .agents/skills/diagnosing-superpowers/prompts/analyst-common.md: sha256:88801c36070be2a54a8a9a29632b01ab21db053e2e76ee49b5252a9b74ca4090
+    .agents/skills/brainstorming/visual-companion.md: sha256:508018aaf70a317f74b3c74e6c8f8f32aecf8f05765826fd909a26a1b3cd3cc9
+    .agents/skills/diagnosing-superpowers/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .agents/skills/diagnosing-superpowers/SKILL.md: sha256:ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601
+    .agents/skills/diagnosing-superpowers/prompts/analyst-common.md: sha256:ea5f9019161fc53b4aa13678e708d871d67371f0cd0dedc0410cadf7501c981f
     .agents/skills/diagnosing-superpowers/prompts/cost-and-time.md: sha256:fe97a66d4db3b436816ef82694bda413b522b3a862dd41978da01e358fffecc4
     .agents/skills/diagnosing-superpowers/prompts/plan-adherence.md: sha256:1dcbab82033598a2e9c9ee42e950d4b1822d2c871c02cef9e102cdd5cbbda113
     .agents/skills/diagnosing-superpowers/prompts/quality-evidence.md: sha256:749d11cf678f379ed77a29274cad456634e0284aa523639a1a214a9f2b986eb1
     .agents/skills/diagnosing-superpowers/prompts/repeated-work.md: sha256:895027f2dfa4b1b8bcdb7ac9aec8d45a80bff212fad6ec6cad5ab38fa68322f5
     .agents/skills/diagnosing-superpowers/prompts/request-conflicts.md: sha256:e800e38d8b7752c212c76c5c3ed75cd78b749684263ea0c313586f26af6f4b5c
-    .agents/skills/diagnosing-superpowers/prompts/scrub-audit.md: sha256:5cc48f05a7f81f5f7e05e0c7ceafc0fb8774bcaf75fe88dcb5c7e408026c70ad
-    .agents/skills/diagnosing-superpowers/prompts/scrub.md: sha256:854cb3320cc5377b493cea2f72519d67983464882db68a0f408a7d0a0f040b8c
-    .agents/skills/diagnosing-superpowers/prompts/similar-session.md: sha256:b190f713b463df2bb5ec3914647e204074d1bd50643a53159db6d13cace916c1
+    .agents/skills/diagnosing-superpowers/prompts/scrub-audit.md: sha256:ad8a8d26d3b3140a97147bc5533a057679dcefd0f430a699bdcf1bd80da553e4
+    .agents/skills/diagnosing-superpowers/prompts/scrub.md: sha256:8d5d10ca00740d4694dfd525a674c087620bbabc305f932ab470b50f9ebaef94
+    .agents/skills/diagnosing-superpowers/prompts/similar-session.md: sha256:96b144a84af96bb154c052133aa40c8827450aef182a3f8420a826f11308d205
     .agents/skills/diagnosing-superpowers/prompts/skill-timeline.md: sha256:45d604d583b57a77b9033eced8eb875ef342af70fcd66cf7d15c6dc89964890f
     .agents/skills/diagnosing-superpowers/prompts/stumbles.md: sha256:1f2d1f048aff7b8b400006301f1ce8c232ecc7e9d5f705af27a849b2c03ea2e7
-    .agents/skills/diagnosing-superpowers/references/context-safety.md: sha256:e6be2bd3495f454d4bedee9484d728d245d1fa656e11fc4ceec5693c16e4730a
-    .agents/skills/diagnosing-superpowers/references/github-issues.md: sha256:d26ef9197b4a6ae5159ae6d11abd162bcc624d95fc7ccf508e07b68f916a1b19
-    .agents/skills/diagnosing-superpowers/references/redaction-policy.md: sha256:96b16f47074838fe2d7e609577d6f8b0ad460f8378b281a3f96ee23cb5a08bde
+    .agents/skills/diagnosing-superpowers/references/context-safety.md: sha256:10e18ebff744536d5f1eef5b98a4fe142560a47e2402d944b7786c5378e3b8b8
+    .agents/skills/diagnosing-superpowers/references/github-issues.md: sha256:63b2b837ab29d54259cde4da4abbb9923d18154db2088809c288930355062946
+    .agents/skills/diagnosing-superpowers/references/redaction-policy.md: sha256:2a5f1b52b8eba457a840daf979fbd6bc6793e2b27544f7e3799d26760ee77e21
     .agents/skills/diagnosing-superpowers/references/session-discovery.md: sha256:6d1dced083e5d978448a78df298cf515531b0eb39b2854a4a2afbffeb69a7435
     .agents/skills/diagnosing-superpowers/templates/bundle-README.md: sha256:2e6ddc6b106028d5ebd00a50ad93a77111d675c219ee1273cd0857869e8d51ec
     .agents/skills/diagnosing-superpowers/templates/case.md: sha256:597892462be83bc478536ec91f7c285f6dd25d119c560734a3a180fe8471301d
-    .agents/skills/diagnosing-superpowers/templates/issue.md: sha256:afd21779e5de5bc5adfe2f5a50a04e44ab8d50d9ad0f829243de248d6f023eed
+    .agents/skills/diagnosing-superpowers/templates/issue.md: sha256:594b1076a739d174027f8ac59cc85f06164f717d356543f965ffc14564f8e539
     .agents/skills/diagnosing-superpowers/templates/report.md: sha256:38295d0fd785e8608f330815c59ebd7047942002ec7085aecbed54681f56b0c1
+    .agents/skills/dispatching-parallel-agents/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
     .agents/skills/dispatching-parallel-agents/SKILL.md: sha256:1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c
-    .agents/skills/executing-plans/SKILL.md: sha256:0affc661f5030942f09c9d67ab5ff769a1ef284028fc251f7e5ff284b15b154c
-    .agents/skills/executing-plans/scripts/task-done: sha256:d0d4f2397c85a4426443ea955e699ef12568b41b408ec6122d4ec2433ee3a5f6
-    .agents/skills/executing-plans/scripts/task-start: sha256:f833693c8fce3700fc9f841562d80f8015cd40f652c168a3405ac3e46947a1fe
-    .agents/skills/finishing-a-development-branch/SKILL.md: sha256:8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65
+    .agents/skills/executing-plans/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .agents/skills/executing-plans/SKILL.md: sha256:a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e
+    .agents/skills/executing-plans/scripts/task-done: sha256:0b25f331d6e49af337ebec5602cf7eed03f7aa557fb111c044fd05025cfe9e33
+    .agents/skills/executing-plans/scripts/task-start: sha256:285c5126779fb5c30456ab3c1808999c7707cb0c8c31bd012bf634b8641937b5
+    .agents/skills/finishing-a-development-branch/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .agents/skills/finishing-a-development-branch/SKILL.md: sha256:7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9
+    .agents/skills/receiving-code-review/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
     .agents/skills/receiving-code-review/SKILL.md: sha256:091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438
-    .agents/skills/requesting-code-review/SKILL.md: sha256:2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc
+    .agents/skills/requesting-code-review/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .agents/skills/requesting-code-review/SKILL.md: sha256:945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331
     .agents/skills/requesting-code-review/code-reviewer.md: sha256:82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb
-    .agents/skills/subagent-driven-development/SKILL.md: sha256:ba41f697136cba88a7962d60c8e2f97488ba04a8688b1d0fbeb27f6953808e75
-    .agents/skills/subagent-driven-development/implementer-prompt.md: sha256:81dd9d5a3fb0b09b96b5829f03b9796842f3199ef7591d1ba1c2db2a515f64d0
-    .agents/skills/subagent-driven-development/re-review-prompt.md: sha256:0828a5e9cbb12ba49f14621dd8c3953c48c0fc383e75bb5494f055ed0d6d824f
+    .agents/skills/subagent-driven-development/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .agents/skills/subagent-driven-development/SKILL.md: sha256:f1fb1d55d7d3b98b35c6991851fbdcb8183ea9c72fa95e87513e3e643eb6d25c
+    .agents/skills/subagent-driven-development/implementer-prompt.md: sha256:b8ddb561a3a0e881be025f89f96978d9bacd9c07e117a4f75104362534f8b2f0
+    .agents/skills/subagent-driven-development/re-review-prompt.md: sha256:ad54d0a10f1c2c8e656456e0a46e654af5dfe5ee6bcef63428cfd69b8dcd9311
     .agents/skills/subagent-driven-development/references/batching.md: sha256:b54dc7e23dbfb90db89bcb2fb3af591aabf6a271a165fbc0da4c6f9439980eac
+    .agents/skills/subagent-driven-development/references/branch-guard.md: sha256:e411798d30dbc55beda46011ed4100e578b823d304d3804f66648b08ceeddffc
     .agents/skills/subagent-driven-development/references/cannot-verify.md: sha256:e698713a15e0eabf1a2ab26ffe1bb04bf70c9d6d2e2060d44a0f9a1bdd4408bf
-    .agents/skills/subagent-driven-development/references/final-review.md: sha256:09c5d32e8e927b167ac7ccd3d71825143d320c27b2b7e3e2a63d1e8b37059b3a
-    .agents/skills/subagent-driven-development/references/fix-loop.md: sha256:eafff1f801af2ced86e8761f3eeef04b701860d986ba5d0a8b20d506a75104bb
+    .agents/skills/subagent-driven-development/references/final-review.md: sha256:800f8f406660c859b2d5d2a24e5100d5f567e2e32f0a1063da92489d568184cb
+    .agents/skills/subagent-driven-development/references/fix-loop.md: sha256:1938ce707915efc44021e563ebc29666329e20ad861b6c50b89f305b8f4e8d8b
     .agents/skills/subagent-driven-development/references/handling-reports.md: sha256:8f759cdd4936220c38aab05b6d6c48c6df8ac8f146b0f37a6d2facbf87133c67
     .agents/skills/subagent-driven-development/references/preflight.md: sha256:3ea21c5fc1af1a190ac8a9d19ceb0849b47bf2ffe27b87dffcc21b6a0539776c
     .agents/skills/subagent-driven-development/references/resuming.md: sha256:ff6e38bde2276faa2a7e93513086caded0ea10edbf2ec7f349a7e3b0d7c668c4
-    .agents/skills/subagent-driven-development/scripts/review-package: sha256:f9275175b2276b1d5fdb1bae0bedaadd2a950659b7c6f311ea37ff85e1861b1f
-    .agents/skills/subagent-driven-development/scripts/sdd-workspace: sha256:4fd9770e7a49b6bde488c0e92bac1b3bd01fcbdaf8f06b6c4efbe3a1abd99f86
-    .agents/skills/subagent-driven-development/scripts/task-brief: sha256:cc563538e09abf719b34ddf4b2fa7a65cf3b301729039dbfa923cb060f729146
-    .agents/skills/subagent-driven-development/task-reviewer-prompt.md: sha256:bfed55c8f19d0ff6ed57b0fe09127c92890e9311c6c73917129598826bf9ebe8
-    .agents/skills/systematic-debugging/CREATION-LOG.md: sha256:c24733a5b1821bd6bed1fc950261f0b9f4e90097e0bbb96459d8179713730789
-    .agents/skills/systematic-debugging/SKILL.md: sha256:51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202
+    .agents/skills/subagent-driven-development/scripts/review-package: sha256:de0843ce7daa96ef261240557771a86c39a9356d42f1548939c50c6fbc29cbae
+    .agents/skills/subagent-driven-development/scripts/sdd-repo: sha256:6f8256a776968d394bae679572e41ce572fd45c72074b98f9a8eb8b4f160e06f
+    .agents/skills/subagent-driven-development/scripts/sdd-workspace: sha256:3cfcc391e7239daa7818c234f524ef076b8a588a9805cb297d52ae4f5fb3b8d6
+    .agents/skills/subagent-driven-development/scripts/task-brief: sha256:bb37c1394cbe6509b0cdcacc775fe1cb7e854405892f36c4be1b17025094961b
+    .agents/skills/subagent-driven-development/task-reviewer-prompt.md: sha256:61a04c2fb29907887d8babee1594f5e35ae26d461e7e584f5b7c283215165e08
+    .agents/skills/systematic-debugging/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .agents/skills/systematic-debugging/SKILL.md: sha256:4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8
     .agents/skills/systematic-debugging/condition-based-waiting-example.ts: sha256:40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e
-    .agents/skills/systematic-debugging/condition-based-waiting.md: sha256:e89fec8400d6cd50f43407cec9fab50976ba4d55d0ec2eb51c0bd68036b54c26
-    .agents/skills/systematic-debugging/defense-in-depth.md: sha256:1e175fb86fc357e58c6aebf5441e481e1b7868b4380c0456b63a17eefbd18ba7
+    .agents/skills/systematic-debugging/condition-based-waiting.md: sha256:e8318032f57e4c93727f426a4a54c7ece688b5e5303061f8bf987d0c926918bd
+    .agents/skills/systematic-debugging/defense-in-depth.md: sha256:09859b8ddde6fc68802c82565308403f9e19dbd8014c9760be6160dcf25f6f41
     .agents/skills/systematic-debugging/find-polluter.sh: sha256:dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c
     .agents/skills/systematic-debugging/root-cause-tracing.md: sha256:75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8
-    .agents/skills/systematic-debugging/test-academic.md: sha256:fe2ba480d78ac0d686dc025f41c2a32a43d642bf533f91b0c6053a04d35d6486
-    .agents/skills/systematic-debugging/test-pressure-1.md: sha256:0b6a915db0054577819834c79be9eb614e97bddba10d73768e1fbe91cfed048a
-    .agents/skills/systematic-debugging/test-pressure-2.md: sha256:b2030aeffba07050e8ad573ddf87486457c4a016a786bb326235bebd856f2016
-    .agents/skills/systematic-debugging/test-pressure-3.md: sha256:96b50a52e2c7989c9cf20fb752c47c1e9a3a70dc362f8f7989f8f5b64dac7708
+    .agents/skills/test-driven-development/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
     .agents/skills/test-driven-development/SKILL.md: sha256:64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d
-    .agents/skills/test-driven-development/testing-anti-patterns.md: sha256:bde453bc258f06543987477c837939afaa774ea2acbd9f308d702fc452bc4283
     .agents/skills/test-driven-development/writing-good-tests.md: sha256:51471c853306ff92ca8bb41dcaea05f31c0e46b03651f8f3c99754b7172f4ae1
-    .agents/skills/using-git-worktrees/SKILL.md: sha256:8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd
+    .agents/skills/using-git-worktrees/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .agents/skills/using-git-worktrees/SKILL.md: sha256:6bbbcfc3efe0babb016239d0a9faa487a5dc4714e4a20f45994c19950a3ecdd0
+    .agents/skills/using-superpowers/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
     .agents/skills/using-superpowers/SKILL.md: sha256:82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba
     .agents/skills/using-superpowers/references/antigravity-tools.md: sha256:4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0
-    .agents/skills/using-superpowers/references/claude-code-tools.md: sha256:21479a3fee27448cab8748a3b5687e53bb257883bda9c070426f9a1ab5cebf1b
-    .agents/skills/using-superpowers/references/codex-tools.md: sha256:1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7
-    .agents/skills/using-superpowers/references/gemini-tools.md: sha256:62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965
-    .agents/skills/using-superpowers/references/hermes-tools.md: sha256:e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190
-    .agents/skills/using-superpowers/references/muse-tools.md: sha256:5a1da5c575fe18456ca71cd47ebfd8a38c745f8d82a67fe64d5b83080000eeb3
+    .agents/skills/using-superpowers/references/claude-code-tools.md: sha256:5a7c8f2c9581525601cdbb572cec33fe318ff74f7bdc21c93eed33204462713e
+    .agents/skills/using-superpowers/references/codex-tools.md: sha256:43985d1b0920c09da26abceba33497721ba588949924d5f8a3ef658463e299a3
+    .agents/skills/using-superpowers/references/gemini-tools.md: sha256:3bfd8e6e168458f2d1096f293c4b62d2ae445d4130f7de58c6327b2625fba0b9
+    .agents/skills/using-superpowers/references/hermes-tools.md: sha256:994ba908f7555ddae085188612348790049d1b44d0e43243ee9fbfb6ffd62956
+    .agents/skills/using-superpowers/references/muse-tools.md: sha256:388630c08b649d79b1e16c49ba6a9a9f7716a55f8f5672be03c043d51c358916
     .agents/skills/using-superpowers/references/pi-tools.md: sha256:703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5
+    .agents/skills/verification-before-completion/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
     .agents/skills/verification-before-completion/SKILL.md: sha256:2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3
-    .agents/skills/writing-plans/SKILL.md: sha256:a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a
-    .agents/skills/writing-skills/SKILL.md: sha256:516999ff95e3bd19fd80301ae2f42b7b15f8de8076c3156b693e1ffd5a25e496
+    .agents/skills/writing-plans/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .agents/skills/writing-plans/SKILL.md: sha256:8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b
+    .agents/skills/writing-skills/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .agents/skills/writing-skills/SKILL.md: sha256:cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233
     .agents/skills/writing-skills/references/CLAUDE_MD_TESTING.md: sha256:0b379a3415e185d3c434b3ad283d8aa132f3022c2a4f210f168865b5986bcef0
     .agents/skills/writing-skills/references/anthropic-best-practices.md: sha256:217629b356c09c9bd11017c9788e8fc654ca1b32c92d4a51cd490e16dd65e59a
-    .agents/skills/writing-skills/references/bulletproofing.md: sha256:9397023e6bc85b556a57f3097371363bf03e28e755c57f403f470bcda90e0a23
-    .agents/skills/writing-skills/references/discovery.md: sha256:c6bbc74af3be90f693f7cbc986af6fa94e8df75f65109b52e96032587f5b92af
+    .agents/skills/writing-skills/references/bulletproofing.md: sha256:9423fe353eb4772fe9b6b899714a7ce5969426496d48873953a1513579a5c576
+    .agents/skills/writing-skills/references/discovery.md: sha256:18f7312e871cacdd7fbd687079a77f5bd2c03439a5a72a59611f47e3fba18657
     .agents/skills/writing-skills/references/flowcharts.md: sha256:8b1f542391f274f0d33f3457ac099a3d317d6877eaa3b8d3b1ebef151b55fda7
     .agents/skills/writing-skills/references/graphviz-conventions.dot: sha256:e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694
     .agents/skills/writing-skills/references/persuasion-principles.md: sha256:a51bc9bf75189ea73a27b3fb504a2fdfdb966fb1f7f1cdf03203230a216ccc03
-    .agents/skills/writing-skills/references/testing-skills-with-subagents.md: sha256:ed8a6862c085900135962390530d9dc7637ad6d650b4324ce3b051287a5c3f22
-    .agents/skills/writing-skills/render-graphs.js: sha256:c7f412cc629461c4d10287e668731874c0497707023e3e3f74a5355eb2cee196
-    .claude/hooks/superpowers/hooks/run-hook.cmd: sha256:d1fcecfe19df2d083994803f73417710f745bd96c0938f594f87096005b1e403
-    .claude/hooks/superpowers/hooks/session-start: sha256:5c15e62a90ed13ad8e4b3561148c54c26c6ee28b41ec3a55a241f68b400d886d
-    .claude/skills/brainstorming/SKILL.md: sha256:61a7ef918652108c76a3fd01e02dd92d39996c6b46d4cb2819cbd03f6c45e46a
+    .agents/skills/writing-skills/references/testing-skills-with-subagents.md: sha256:1b2c3c8bf545021e843c90ef36b233e13367a550f8e6368a4e6bb1521f4ca757
+    .agents/skills/writing-skills/render-graphs.js: sha256:7e5592ceb3182a8b79b751d719550a8a6f0216270e9cc3ca0a80426e52d94454
+    .claude/skills/brainstorming/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .claude/skills/brainstorming/SKILL.md: sha256:76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3
     .claude/skills/brainstorming/builder-check-prompt.md: sha256:36d51a4723d6f0a3ce5811a0ea3b3a8424f07533947e1355f5d8cb8cce40c55e
-    .claude/skills/brainstorming/scripts/frame-template.html: sha256:6a8a4e58bd6a44b904e2e3c57de774481d909204597e1498de53f1b2fecc4c4e
-    .claude/skills/brainstorming/scripts/helper.js: sha256:43c6d69954a46ec34a2a262bcc62a9a7e83e839c739f199cb72646d397c686e3
+    .claude/skills/brainstorming/scripts/frame-template.html: sha256:82b828d8cb1551238550355eff264e065482272961457e226598b25f9fb9cf0a
+    .claude/skills/brainstorming/scripts/helper.js: sha256:e295414bfd3e8c96fa8b805bdff987d07df32499506bc371b91b67b89b89d7c3
     .claude/skills/brainstorming/scripts/server.cjs: sha256:763abf96510e0b892a1141397b31aa82ef900cf87ed34dde94bc8782baf4a7ca
-    .claude/skills/brainstorming/scripts/start-server.sh: sha256:a4e5ae84275bcaacd2f84345afeabe59cf7b00ba080e123da7cc1fb226f12847
+    .claude/skills/brainstorming/scripts/start-server.sh: sha256:e017fb924d456497e1ebc903dd59e8f06dfaef922b436e5bd02f9c128b7a5048
     .claude/skills/brainstorming/scripts/stop-server.sh: sha256:0b5ccbbd57f62d3ed88993f7940b5ee0e5c0fc9b21c550c623da4f6292e47daf
-    .claude/skills/brainstorming/visual-companion.md: sha256:6ffcb038b53254bd31debaa15e12dcd4ff24bd63d690e0b644ac6396701cf2e2
-    .claude/skills/diagnosing-superpowers/SKILL.md: sha256:3143de8695c5a2d63e8b1675f33837578076f464deb127c2ebdd0b46fceef886
-    .claude/skills/diagnosing-superpowers/prompts/analyst-common.md: sha256:88801c36070be2a54a8a9a29632b01ab21db053e2e76ee49b5252a9b74ca4090
+    .claude/skills/brainstorming/visual-companion.md: sha256:508018aaf70a317f74b3c74e6c8f8f32aecf8f05765826fd909a26a1b3cd3cc9
+    .claude/skills/diagnosing-superpowers/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .claude/skills/diagnosing-superpowers/SKILL.md: sha256:ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601
+    .claude/skills/diagnosing-superpowers/prompts/analyst-common.md: sha256:ea5f9019161fc53b4aa13678e708d871d67371f0cd0dedc0410cadf7501c981f
     .claude/skills/diagnosing-superpowers/prompts/cost-and-time.md: sha256:fe97a66d4db3b436816ef82694bda413b522b3a862dd41978da01e358fffecc4
     .claude/skills/diagnosing-superpowers/prompts/plan-adherence.md: sha256:1dcbab82033598a2e9c9ee42e950d4b1822d2c871c02cef9e102cdd5cbbda113
     .claude/skills/diagnosing-superpowers/prompts/quality-evidence.md: sha256:749d11cf678f379ed77a29274cad456634e0284aa523639a1a214a9f2b986eb1
     .claude/skills/diagnosing-superpowers/prompts/repeated-work.md: sha256:895027f2dfa4b1b8bcdb7ac9aec8d45a80bff212fad6ec6cad5ab38fa68322f5
     .claude/skills/diagnosing-superpowers/prompts/request-conflicts.md: sha256:e800e38d8b7752c212c76c5c3ed75cd78b749684263ea0c313586f26af6f4b5c
-    .claude/skills/diagnosing-superpowers/prompts/scrub-audit.md: sha256:5cc48f05a7f81f5f7e05e0c7ceafc0fb8774bcaf75fe88dcb5c7e408026c70ad
-    .claude/skills/diagnosing-superpowers/prompts/scrub.md: sha256:854cb3320cc5377b493cea2f72519d67983464882db68a0f408a7d0a0f040b8c
-    .claude/skills/diagnosing-superpowers/prompts/similar-session.md: sha256:b190f713b463df2bb5ec3914647e204074d1bd50643a53159db6d13cace916c1
+    .claude/skills/diagnosing-superpowers/prompts/scrub-audit.md: sha256:ad8a8d26d3b3140a97147bc5533a057679dcefd0f430a699bdcf1bd80da553e4
+    .claude/skills/diagnosing-superpowers/prompts/scrub.md: sha256:8d5d10ca00740d4694dfd525a674c087620bbabc305f932ab470b50f9ebaef94
+    .claude/skills/diagnosing-superpowers/prompts/similar-session.md: sha256:96b144a84af96bb154c052133aa40c8827450aef182a3f8420a826f11308d205
     .claude/skills/diagnosing-superpowers/prompts/skill-timeline.md: sha256:45d604d583b57a77b9033eced8eb875ef342af70fcd66cf7d15c6dc89964890f
     .claude/skills/diagnosing-superpowers/prompts/stumbles.md: sha256:1f2d1f048aff7b8b400006301f1ce8c232ecc7e9d5f705af27a849b2c03ea2e7
-    .claude/skills/diagnosing-superpowers/references/context-safety.md: sha256:e6be2bd3495f454d4bedee9484d728d245d1fa656e11fc4ceec5693c16e4730a
-    .claude/skills/diagnosing-superpowers/references/github-issues.md: sha256:d26ef9197b4a6ae5159ae6d11abd162bcc624d95fc7ccf508e07b68f916a1b19
-    .claude/skills/diagnosing-superpowers/references/redaction-policy.md: sha256:96b16f47074838fe2d7e609577d6f8b0ad460f8378b281a3f96ee23cb5a08bde
+    .claude/skills/diagnosing-superpowers/references/context-safety.md: sha256:10e18ebff744536d5f1eef5b98a4fe142560a47e2402d944b7786c5378e3b8b8
+    .claude/skills/diagnosing-superpowers/references/github-issues.md: sha256:63b2b837ab29d54259cde4da4abbb9923d18154db2088809c288930355062946
+    .claude/skills/diagnosing-superpowers/references/redaction-policy.md: sha256:2a5f1b52b8eba457a840daf979fbd6bc6793e2b27544f7e3799d26760ee77e21
     .claude/skills/diagnosing-superpowers/references/session-discovery.md: sha256:6d1dced083e5d978448a78df298cf515531b0eb39b2854a4a2afbffeb69a7435
     .claude/skills/diagnosing-superpowers/templates/bundle-README.md: sha256:2e6ddc6b106028d5ebd00a50ad93a77111d675c219ee1273cd0857869e8d51ec
     .claude/skills/diagnosing-superpowers/templates/case.md: sha256:597892462be83bc478536ec91f7c285f6dd25d119c560734a3a180fe8471301d
-    .claude/skills/diagnosing-superpowers/templates/issue.md: sha256:afd21779e5de5bc5adfe2f5a50a04e44ab8d50d9ad0f829243de248d6f023eed
+    .claude/skills/diagnosing-superpowers/templates/issue.md: sha256:594b1076a739d174027f8ac59cc85f06164f717d356543f965ffc14564f8e539
     .claude/skills/diagnosing-superpowers/templates/report.md: sha256:38295d0fd785e8608f330815c59ebd7047942002ec7085aecbed54681f56b0c1
+    .claude/skills/dispatching-parallel-agents/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
     .claude/skills/dispatching-parallel-agents/SKILL.md: sha256:1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c
-    .claude/skills/executing-plans/SKILL.md: sha256:0affc661f5030942f09c9d67ab5ff769a1ef284028fc251f7e5ff284b15b154c
-    .claude/skills/executing-plans/scripts/task-done: sha256:d0d4f2397c85a4426443ea955e699ef12568b41b408ec6122d4ec2433ee3a5f6
-    .claude/skills/executing-plans/scripts/task-start: sha256:f833693c8fce3700fc9f841562d80f8015cd40f652c168a3405ac3e46947a1fe
-    .claude/skills/finishing-a-development-branch/SKILL.md: sha256:8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65
+    .claude/skills/executing-plans/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .claude/skills/executing-plans/SKILL.md: sha256:a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e
+    .claude/skills/executing-plans/scripts/task-done: sha256:0b25f331d6e49af337ebec5602cf7eed03f7aa557fb111c044fd05025cfe9e33
+    .claude/skills/executing-plans/scripts/task-start: sha256:285c5126779fb5c30456ab3c1808999c7707cb0c8c31bd012bf634b8641937b5
+    .claude/skills/finishing-a-development-branch/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .claude/skills/finishing-a-development-branch/SKILL.md: sha256:7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9
+    .claude/skills/receiving-code-review/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
     .claude/skills/receiving-code-review/SKILL.md: sha256:091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438
-    .claude/skills/requesting-code-review/SKILL.md: sha256:2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc
+    .claude/skills/requesting-code-review/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .claude/skills/requesting-code-review/SKILL.md: sha256:945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331
     .claude/skills/requesting-code-review/code-reviewer.md: sha256:82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb
-    .claude/skills/subagent-driven-development/SKILL.md: sha256:ba41f697136cba88a7962d60c8e2f97488ba04a8688b1d0fbeb27f6953808e75
-    .claude/skills/subagent-driven-development/implementer-prompt.md: sha256:81dd9d5a3fb0b09b96b5829f03b9796842f3199ef7591d1ba1c2db2a515f64d0
-    .claude/skills/subagent-driven-development/re-review-prompt.md: sha256:0828a5e9cbb12ba49f14621dd8c3953c48c0fc383e75bb5494f055ed0d6d824f
+    .claude/skills/subagent-driven-development/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .claude/skills/subagent-driven-development/SKILL.md: sha256:f1fb1d55d7d3b98b35c6991851fbdcb8183ea9c72fa95e87513e3e643eb6d25c
+    .claude/skills/subagent-driven-development/implementer-prompt.md: sha256:b8ddb561a3a0e881be025f89f96978d9bacd9c07e117a4f75104362534f8b2f0
+    .claude/skills/subagent-driven-development/re-review-prompt.md: sha256:ad54d0a10f1c2c8e656456e0a46e654af5dfe5ee6bcef63428cfd69b8dcd9311
     .claude/skills/subagent-driven-development/references/batching.md: sha256:b54dc7e23dbfb90db89bcb2fb3af591aabf6a271a165fbc0da4c6f9439980eac
+    .claude/skills/subagent-driven-development/references/branch-guard.md: sha256:e411798d30dbc55beda46011ed4100e578b823d304d3804f66648b08ceeddffc
     .claude/skills/subagent-driven-development/references/cannot-verify.md: sha256:e698713a15e0eabf1a2ab26ffe1bb04bf70c9d6d2e2060d44a0f9a1bdd4408bf
-    .claude/skills/subagent-driven-development/references/final-review.md: sha256:09c5d32e8e927b167ac7ccd3d71825143d320c27b2b7e3e2a63d1e8b37059b3a
-    .claude/skills/subagent-driven-development/references/fix-loop.md: sha256:eafff1f801af2ced86e8761f3eeef04b701860d986ba5d0a8b20d506a75104bb
+    .claude/skills/subagent-driven-development/references/final-review.md: sha256:800f8f406660c859b2d5d2a24e5100d5f567e2e32f0a1063da92489d568184cb
+    .claude/skills/subagent-driven-development/references/fix-loop.md: sha256:1938ce707915efc44021e563ebc29666329e20ad861b6c50b89f305b8f4e8d8b
     .claude/skills/subagent-driven-development/references/handling-reports.md: sha256:8f759cdd4936220c38aab05b6d6c48c6df8ac8f146b0f37a6d2facbf87133c67
     .claude/skills/subagent-driven-development/references/preflight.md: sha256:3ea21c5fc1af1a190ac8a9d19ceb0849b47bf2ffe27b87dffcc21b6a0539776c
     .claude/skills/subagent-driven-development/references/resuming.md: sha256:ff6e38bde2276faa2a7e93513086caded0ea10edbf2ec7f349a7e3b0d7c668c4
-    .claude/skills/subagent-driven-development/scripts/review-package: sha256:f9275175b2276b1d5fdb1bae0bedaadd2a950659b7c6f311ea37ff85e1861b1f
-    .claude/skills/subagent-driven-development/scripts/sdd-workspace: sha256:4fd9770e7a49b6bde488c0e92bac1b3bd01fcbdaf8f06b6c4efbe3a1abd99f86
-    .claude/skills/subagent-driven-development/scripts/task-brief: sha256:cc563538e09abf719b34ddf4b2fa7a65cf3b301729039dbfa923cb060f729146
-    .claude/skills/subagent-driven-development/task-reviewer-prompt.md: sha256:bfed55c8f19d0ff6ed57b0fe09127c92890e9311c6c73917129598826bf9ebe8
-    .claude/skills/systematic-debugging/CREATION-LOG.md: sha256:c24733a5b1821bd6bed1fc950261f0b9f4e90097e0bbb96459d8179713730789
-    .claude/skills/systematic-debugging/SKILL.md: sha256:51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202
+    .claude/skills/subagent-driven-development/scripts/review-package: sha256:de0843ce7daa96ef261240557771a86c39a9356d42f1548939c50c6fbc29cbae
+    .claude/skills/subagent-driven-development/scripts/sdd-repo: sha256:6f8256a776968d394bae679572e41ce572fd45c72074b98f9a8eb8b4f160e06f
+    .claude/skills/subagent-driven-development/scripts/sdd-workspace: sha256:3cfcc391e7239daa7818c234f524ef076b8a588a9805cb297d52ae4f5fb3b8d6
+    .claude/skills/subagent-driven-development/scripts/task-brief: sha256:bb37c1394cbe6509b0cdcacc775fe1cb7e854405892f36c4be1b17025094961b
+    .claude/skills/subagent-driven-development/task-reviewer-prompt.md: sha256:61a04c2fb29907887d8babee1594f5e35ae26d461e7e584f5b7c283215165e08
+    .claude/skills/systematic-debugging/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .claude/skills/systematic-debugging/SKILL.md: sha256:4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8
     .claude/skills/systematic-debugging/condition-based-waiting-example.ts: sha256:40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e
-    .claude/skills/systematic-debugging/condition-based-waiting.md: sha256:e89fec8400d6cd50f43407cec9fab50976ba4d55d0ec2eb51c0bd68036b54c26
-    .claude/skills/systematic-debugging/defense-in-depth.md: sha256:1e175fb86fc357e58c6aebf5441e481e1b7868b4380c0456b63a17eefbd18ba7
+    .claude/skills/systematic-debugging/condition-based-waiting.md: sha256:e8318032f57e4c93727f426a4a54c7ece688b5e5303061f8bf987d0c926918bd
+    .claude/skills/systematic-debugging/defense-in-depth.md: sha256:09859b8ddde6fc68802c82565308403f9e19dbd8014c9760be6160dcf25f6f41
     .claude/skills/systematic-debugging/find-polluter.sh: sha256:dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c
     .claude/skills/systematic-debugging/root-cause-tracing.md: sha256:75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8
-    .claude/skills/systematic-debugging/test-academic.md: sha256:fe2ba480d78ac0d686dc025f41c2a32a43d642bf533f91b0c6053a04d35d6486
-    .claude/skills/systematic-debugging/test-pressure-1.md: sha256:0b6a915db0054577819834c79be9eb614e97bddba10d73768e1fbe91cfed048a
-    .claude/skills/systematic-debugging/test-pressure-2.md: sha256:b2030aeffba07050e8ad573ddf87486457c4a016a786bb326235bebd856f2016
-    .claude/skills/systematic-debugging/test-pressure-3.md: sha256:96b50a52e2c7989c9cf20fb752c47c1e9a3a70dc362f8f7989f8f5b64dac7708
+    .claude/skills/test-driven-development/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
     .claude/skills/test-driven-development/SKILL.md: sha256:64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d
     .claude/skills/test-driven-development/writing-good-tests.md: sha256:51471c853306ff92ca8bb41dcaea05f31c0e46b03651f8f3c99754b7172f4ae1
-    .claude/skills/using-git-worktrees/SKILL.md: sha256:8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd
+    .claude/skills/using-git-worktrees/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .claude/skills/using-git-worktrees/SKILL.md: sha256:6bbbcfc3efe0babb016239d0a9faa487a5dc4714e4a20f45994c19950a3ecdd0
+    .claude/skills/using-superpowers/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
     .claude/skills/using-superpowers/SKILL.md: sha256:82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba
     .claude/skills/using-superpowers/references/antigravity-tools.md: sha256:4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0
-    .claude/skills/using-superpowers/references/claude-code-tools.md: sha256:21479a3fee27448cab8748a3b5687e53bb257883bda9c070426f9a1ab5cebf1b
-    .claude/skills/using-superpowers/references/codex-tools.md: sha256:1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7
-    .claude/skills/using-superpowers/references/gemini-tools.md: sha256:62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965
-    .claude/skills/using-superpowers/references/hermes-tools.md: sha256:e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190
-    .claude/skills/using-superpowers/references/muse-tools.md: sha256:5a1da5c575fe18456ca71cd47ebfd8a38c745f8d82a67fe64d5b83080000eeb3
+    .claude/skills/using-superpowers/references/claude-code-tools.md: sha256:5a7c8f2c9581525601cdbb572cec33fe318ff74f7bdc21c93eed33204462713e
+    .claude/skills/using-superpowers/references/codex-tools.md: sha256:43985d1b0920c09da26abceba33497721ba588949924d5f8a3ef658463e299a3
+    .claude/skills/using-superpowers/references/gemini-tools.md: sha256:3bfd8e6e168458f2d1096f293c4b62d2ae445d4130f7de58c6327b2625fba0b9
+    .claude/skills/using-superpowers/references/hermes-tools.md: sha256:994ba908f7555ddae085188612348790049d1b44d0e43243ee9fbfb6ffd62956
+    .claude/skills/using-superpowers/references/muse-tools.md: sha256:388630c08b649d79b1e16c49ba6a9a9f7716a55f8f5672be03c043d51c358916
     .claude/skills/using-superpowers/references/pi-tools.md: sha256:703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5
+    .claude/skills/verification-before-completion/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
     .claude/skills/verification-before-completion/SKILL.md: sha256:2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3
-    .claude/skills/writing-plans/SKILL.md: sha256:a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a
-    .claude/skills/writing-skills/SKILL.md: sha256:516999ff95e3bd19fd80301ae2f42b7b15f8de8076c3156b693e1ffd5a25e496
+    .claude/skills/writing-plans/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .claude/skills/writing-plans/SKILL.md: sha256:8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b
+    .claude/skills/writing-skills/LICENSE: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+    .claude/skills/writing-skills/SKILL.md: sha256:cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233
     .claude/skills/writing-skills/references/CLAUDE_MD_TESTING.md: sha256:0b379a3415e185d3c434b3ad283d8aa132f3022c2a4f210f168865b5986bcef0
     .claude/skills/writing-skills/references/anthropic-best-practices.md: sha256:217629b356c09c9bd11017c9788e8fc654ca1b32c92d4a51cd490e16dd65e59a
-    .claude/skills/writing-skills/references/bulletproofing.md: sha256:9397023e6bc85b556a57f3097371363bf03e28e755c57f403f470bcda90e0a23
-    .claude/skills/writing-skills/references/discovery.md: sha256:c6bbc74af3be90f693f7cbc986af6fa94e8df75f65109b52e96032587f5b92af
+    .claude/skills/writing-skills/references/bulletproofing.md: sha256:9423fe353eb4772fe9b6b899714a7ce5969426496d48873953a1513579a5c576
+    .claude/skills/writing-skills/references/discovery.md: sha256:18f7312e871cacdd7fbd687079a77f5bd2c03439a5a72a59611f47e3fba18657
     .claude/skills/writing-skills/references/flowcharts.md: sha256:8b1f542391f274f0d33f3457ac099a3d317d6877eaa3b8d3b1ebef151b55fda7
     .claude/skills/writing-skills/references/graphviz-conventions.dot: sha256:e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694
     .claude/skills/writing-skills/references/persuasion-principles.md: sha256:a51bc9bf75189ea73a27b3fb504a2fdfdb966fb1f7f1cdf03203230a216ccc03
-    .claude/skills/writing-skills/references/testing-skills-with-subagents.md: sha256:ed8a6862c085900135962390530d9dc7637ad6d650b4324ce3b051287a5c3f22
-    .claude/skills/writing-skills/render-graphs.js: sha256:c7f412cc629461c4d10287e668731874c0497707023e3e3f74a5355eb2cee196
-    .codex/hooks/superpowers/hooks/run-hook.cmd: sha256:d1fcecfe19df2d083994803f73417710f745bd96c0938f594f87096005b1e403
-    .codex/hooks/superpowers/hooks/session-start: sha256:5c15e62a90ed13ad8e4b3561148c54c26c6ee28b41ec3a55a241f68b400d886d
-    .github/hooks/scripts/superpowers/hooks/run-hook.cmd: sha256:d1fcecfe19df2d083994803f73417710f745bd96c0938f594f87096005b1e403
-    .github/hooks/scripts/superpowers/hooks/session-start: sha256:5c15e62a90ed13ad8e4b3561148c54c26c6ee28b41ec3a55a241f68b400d886d
-    .github/hooks/superpowers-hooks.json: sha256:af6432012a1b5a0b1644cf05d13acfac69c6671dbf12d0bf08cd8acc062d979d
-  content_hash: sha256:6b5faef50708547c0a36884a8b64295ecf8ee6d902aa0915faac8343828d8bb4
-  declared_license: MIT
+    .claude/skills/writing-skills/references/testing-skills-with-subagents.md: sha256:1b2c3c8bf545021e843c90ef36b233e13367a550f8e6368a4e6bb1521f4ca757
+    .claude/skills/writing-skills/render-graphs.js: sha256:7e5592ceb3182a8b79b751d719550a8a6f0216270e9cc3ca0a80426e52d94454
+  content_hash: sha256:e9758559db9d636285855cec6bf8abe1fc1ba8932ba91ace10107c602caa2d25
+  skill_paths:
+    brainstorming: brainstorming
+    diagnosing-superpowers: diagnosing-superpowers
+    dispatching-parallel-agents: dispatching-parallel-agents
+    executing-plans: executing-plans
+    finishing-a-development-branch: finishing-a-development-branch
+    receiving-code-review: receiving-code-review
+    requesting-code-review: requesting-code-review
+    subagent-driven-development: subagent-driven-development
+    systematic-debugging: systematic-debugging
+    test-driven-development: test-driven-development
+    using-git-worktrees: using-git-worktrees
+    using-superpowers: using-superpowers
+    verification-before-completion: verification-before-completion
+    writing-plans: writing-plans
+    writing-skills: writing-skills
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: brainstorming/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: diagnosing-superpowers/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: dispatching-parallel-agents/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: executing-plans/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: finishing-a-development-branch/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: receiving-code-review/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: requesting-code-review/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: subagent-driven-development/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: systematic-debugging/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: test-driven-development/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: using-git-worktrees/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: using-superpowers/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: verification-before-completion/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: writing-plans/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
+  - path: writing-skills/LICENSE
+    source: LICENSE
+    hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 deployments:
-- kind: project-relative
-  target: agents
-  value: .agents/skills/test-driven-development/testing-anti-patterns.md
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:bde453bc258f06543987477c837939afaa774ea2acbd9f308d702fc452bc4283
-- kind: project-relative
-  target: claude
-  value: .claude/hooks/superpowers/hooks/run-hook.cmd
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:d1fcecfe19df2d083994803f73417710f745bd96c0938f594f87096005b1e403
-- kind: project-relative
-  target: claude
-  value: .claude/hooks/superpowers/hooks/session-start
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:5c15e62a90ed13ad8e4b3561148c54c26c6ee28b41ec3a55a241f68b400d886d
 - kind: project-relative
   target: claude
   value: .claude/rules/apm-plugins.md
@@ -509,61 +586,7 @@ deployments:
   owners:
   - rohta/apm-config/base
   active_owner: rohta/apm-config/base
-  content_hash: sha256:f95b68647254d211907f7b0bcb3a301282feb0f3ac43cea7c6583ecadfa856a3
-- kind: project-relative
-  target: claude
-  value: .claude/rules/apm-workflow.md
-  runtime: null
-  scope: project
-  owners:
-  - rohta/apm-config/base
-  active_owner: rohta/apm-config/base
-  content_hash: sha256:cdb9f1958cd387f408f29f830b985a28bf33b0de9db8a0831530a7e528ef278e
-- kind: project-relative
-  target: claude
-  value: .claude/rules/code-review-generic.md
-  runtime: null
-  scope: project
-  owners:
-  - github/awesome-copilot/instructions/code-review-generic.instructions.md
-  active_owner: github/awesome-copilot/instructions/code-review-generic.instructions.md
-  content_hash: sha256:438a95faf5d7e0c1d52f0be55ca6d751a133a30f07cd95f09390803635267e5d
-- kind: project-relative
-  target: claude
-  value: .claude/rules/dev-workflow.md
-  runtime: null
-  scope: project
-  owners:
-  - rohta/apm-config/base
-  active_owner: rohta/apm-config/base
-  content_hash: sha256:3ed61551aa57fdbb638f4081bbdd2606f4b6b16fef86e5dc23c94adc4df6db32
-- kind: project-relative
-  target: claude
-  value: .claude/rules/feature-spec.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: sha256:3225c0f15396f44a9b09882f0e91204255f5643324f952feea73190e4b809551
-- kind: project-relative
-  target: claude
-  value: .claude/rules/github-ops.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: sha256:68e2a2eb425ae3bf6c033846ae0d640e411c37bdc6f1efcef84daa41b8dfc680
-- kind: project-relative
-  target: claude
-  value: .claude/rules/language.md
-  runtime: null
-  scope: project
-  owners:
-  - rohta/apm-config/base
-  active_owner: rohta/apm-config/base
-  content_hash: sha256:ba3ab130598d94ac7e96e60a393f3d0fd9a00e69a3a6db7415690a53f5aea8ff
+  content_hash: sha256:d4093ff7e36c672533222ffd6b1630b60e928f9f78a02d88e52d4fd82ee53191
 - kind: project-relative
   target: claude
   value: .claude/rules/lint.md
@@ -572,16 +595,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:1ff76e33314db0b04a26b13e3a7e61830f406485ad1da7607dc8b2c655c300d9
-- kind: project-relative
-  target: claude
-  value: .claude/rules/local-dev-workflow.md
-  runtime: null
-  scope: project
-  owners:
-  - rohta/apm-config/base
-  active_owner: rohta/apm-config/base
-  content_hash: sha256:273b4a5ed434d389125bd3386a1a212d6b707fbf27892da38b28512fd8d25048
+  content_hash: sha256:1c30319d319eecb24c5f8d13221a12323bdde1a4786028ec4a26d9d7306caeae
 - kind: project-relative
   target: claude
   value: .claude/rules/mcp-servers.md
@@ -590,25 +604,7 @@ deployments:
   owners:
   - rohta/apm-config/mcp-toolkit
   active_owner: rohta/apm-config/mcp-toolkit
-  content_hash: sha256:8918fe6983e0d1c675400b050db61492892ca5c5a781f50152d25afefffd7829
-- kind: project-relative
-  target: claude
-  value: .claude/rules/pr-review.md
-  runtime: null
-  scope: project
-  owners:
-  - rohta/apm-config/base
-  active_owner: rohta/apm-config/base
-  content_hash: sha256:a641b7cf37e1d054e09509311d21f5ce3bdaf96ff238159a8650676740bc00e8
-- kind: project-relative
-  target: claude
-  value: .claude/rules/review-response-loop.md
-  runtime: null
-  scope: project
-  owners:
-  - rohta/apm-config/base
-  active_owner: rohta/apm-config/base
-  content_hash: sha256:8a403e07e2e29b7acc7309e83381e990c7d72ea417b3ab2bf4b405144701fea1
+  content_hash: sha256:9d854e0e95de12a7eda29a2c4476a63d41c55960d4ea4cb7502ca08554bcfbee
 - kind: project-relative
   target: claude
   value: .claude/rules/setup.md
@@ -617,7 +613,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:2b6e4f1e0a0c714aa294405dc67ab20dd9c089a81945fa25c6291f07fc07fe9e
+  content_hash: sha256:6152af6d64d3c4a3cdfb228395e1f8913adde1584eb8c6d3449f167d0f2322e7
 - kind: project-relative
   target: claude
   value: .claude/rules/styling.md
@@ -629,39 +625,39 @@ deployments:
   content_hash: sha256:f35e25e78afd7a4b65c19104c999e55fbff12112ec4cba10abe55d3d05b36fce
 - kind: project-relative
   target: claude
-  value: .claude/rules/typescript.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: sha256:6bf8ab3e30dc8184bf63622a9d03c084d17de76aac984fef29a98a6c9defe2d5
-- kind: project-relative
-  target: claude
   value: .claude/skills/brainstorming
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/brainstorming/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/brainstorming/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:61a7ef918652108c76a3fd01e02dd92d39996c6b46d4cb2819cbd03f6c45e46a
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3
 - kind: project-relative
   target: claude
   value: .claude/skills/brainstorming/builder-check-prompt.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:36d51a4723d6f0a3ce5811a0ea3b3a8424f07533947e1355f5d8cb8cce40c55e
 - kind: project-relative
   target: claude
@@ -669,26 +665,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:6a8a4e58bd6a44b904e2e3c57de774481d909204597e1498de53f1b2fecc4c4e
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:82b828d8cb1551238550355eff264e065482272961457e226598b25f9fb9cf0a
 - kind: project-relative
   target: claude
   value: .claude/skills/brainstorming/scripts/helper.js
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:43c6d69954a46ec34a2a262bcc62a9a7e83e839c739f199cb72646d397c686e3
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:e295414bfd3e8c96fa8b805bdff987d07df32499506bc371b91b67b89b89d7c3
 - kind: project-relative
   target: claude
   value: .claude/skills/brainstorming/scripts/server.cjs
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:763abf96510e0b892a1141397b31aa82ef900cf87ed34dde94bc8782baf4a7ca
 - kind: project-relative
   target: claude
@@ -696,17 +692,17 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:a4e5ae84275bcaacd2f84345afeabe59cf7b00ba080e123da7cc1fb226f12847
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:e017fb924d456497e1ebc903dd59e8f06dfaef922b436e5bd02f9c128b7a5048
 - kind: project-relative
   target: claude
   value: .claude/skills/brainstorming/scripts/stop-server.sh
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:0b5ccbbd57f62d3ed88993f7940b5ee0e5c0fc9b21c550c623da4f6292e47daf
 - kind: project-relative
   target: claude
@@ -714,44 +710,53 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:6ffcb038b53254bd31debaa15e12dcd4ff24bd63d690e0b644ac6396701cf2e2
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:508018aaf70a317f74b3c74e6c8f8f32aecf8f05765826fd909a26a1b3cd3cc9
 - kind: project-relative
   target: claude
   value: .claude/skills/diagnosing-superpowers
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/diagnosing-superpowers/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/diagnosing-superpowers/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:3143de8695c5a2d63e8b1675f33837578076f464deb127c2ebdd0b46fceef886
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601
 - kind: project-relative
   target: claude
   value: .claude/skills/diagnosing-superpowers/prompts/analyst-common.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:88801c36070be2a54a8a9a29632b01ab21db053e2e76ee49b5252a9b74ca4090
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:ea5f9019161fc53b4aa13678e708d871d67371f0cd0dedc0410cadf7501c981f
 - kind: project-relative
   target: claude
   value: .claude/skills/diagnosing-superpowers/prompts/cost-and-time.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:fe97a66d4db3b436816ef82694bda413b522b3a862dd41978da01e358fffecc4
 - kind: project-relative
   target: claude
@@ -759,8 +764,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:1dcbab82033598a2e9c9ee42e950d4b1822d2c871c02cef9e102cdd5cbbda113
 - kind: project-relative
   target: claude
@@ -768,8 +773,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:749d11cf678f379ed77a29274cad456634e0284aa523639a1a214a9f2b986eb1
 - kind: project-relative
   target: claude
@@ -777,8 +782,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:895027f2dfa4b1b8bcdb7ac9aec8d45a80bff212fad6ec6cad5ab38fa68322f5
 - kind: project-relative
   target: claude
@@ -786,8 +791,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:e800e38d8b7752c212c76c5c3ed75cd78b749684263ea0c313586f26af6f4b5c
 - kind: project-relative
   target: claude
@@ -795,35 +800,35 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:5cc48f05a7f81f5f7e05e0c7ceafc0fb8774bcaf75fe88dcb5c7e408026c70ad
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:ad8a8d26d3b3140a97147bc5533a057679dcefd0f430a699bdcf1bd80da553e4
 - kind: project-relative
   target: claude
   value: .claude/skills/diagnosing-superpowers/prompts/scrub.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:854cb3320cc5377b493cea2f72519d67983464882db68a0f408a7d0a0f040b8c
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:8d5d10ca00740d4694dfd525a674c087620bbabc305f932ab470b50f9ebaef94
 - kind: project-relative
   target: claude
   value: .claude/skills/diagnosing-superpowers/prompts/similar-session.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:b190f713b463df2bb5ec3914647e204074d1bd50643a53159db6d13cace916c1
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:96b144a84af96bb154c052133aa40c8827450aef182a3f8420a826f11308d205
 - kind: project-relative
   target: claude
   value: .claude/skills/diagnosing-superpowers/prompts/skill-timeline.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:45d604d583b57a77b9033eced8eb875ef342af70fcd66cf7d15c6dc89964890f
 - kind: project-relative
   target: claude
@@ -831,8 +836,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:1f2d1f048aff7b8b400006301f1ce8c232ecc7e9d5f705af27a849b2c03ea2e7
 - kind: project-relative
   target: claude
@@ -840,35 +845,35 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:e6be2bd3495f454d4bedee9484d728d245d1fa656e11fc4ceec5693c16e4730a
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:10e18ebff744536d5f1eef5b98a4fe142560a47e2402d944b7786c5378e3b8b8
 - kind: project-relative
   target: claude
   value: .claude/skills/diagnosing-superpowers/references/github-issues.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:d26ef9197b4a6ae5159ae6d11abd162bcc624d95fc7ccf508e07b68f916a1b19
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:63b2b837ab29d54259cde4da4abbb9923d18154db2088809c288930355062946
 - kind: project-relative
   target: claude
   value: .claude/skills/diagnosing-superpowers/references/redaction-policy.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:96b16f47074838fe2d7e609577d6f8b0ad460f8378b281a3f96ee23cb5a08bde
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:2a5f1b52b8eba457a840daf979fbd6bc6793e2b27544f7e3799d26760ee77e21
 - kind: project-relative
   target: claude
   value: .claude/skills/diagnosing-superpowers/references/session-discovery.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:6d1dced083e5d978448a78df298cf515531b0eb39b2854a4a2afbffeb69a7435
 - kind: project-relative
   target: claude
@@ -876,8 +881,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:2e6ddc6b106028d5ebd00a50ad93a77111d675c219ee1273cd0857869e8d51ec
 - kind: project-relative
   target: claude
@@ -885,8 +890,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:597892462be83bc478536ec91f7c285f6dd25d119c560734a3a180fe8471301d
 - kind: project-relative
   target: claude
@@ -894,17 +899,17 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:afd21779e5de5bc5adfe2f5a50a04e44ab8d50d9ad0f829243de248d6f023eed
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:594b1076a739d174027f8ac59cc85f06164f717d356543f965ffc14564f8e539
 - kind: project-relative
   target: claude
   value: .claude/skills/diagnosing-superpowers/templates/report.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:38295d0fd785e8608f330815c59ebd7047942002ec7085aecbed54681f56b0c1
 - kind: project-relative
   target: claude
@@ -912,17 +917,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/dispatching-parallel-agents/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/dispatching-parallel-agents/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c
 - kind: project-relative
   target: claude
@@ -930,71 +944,98 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/executing-plans/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/executing-plans/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:0affc661f5030942f09c9d67ab5ff769a1ef284028fc251f7e5ff284b15b154c
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e
 - kind: project-relative
   target: claude
   value: .claude/skills/executing-plans/scripts/task-done
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:d0d4f2397c85a4426443ea955e699ef12568b41b408ec6122d4ec2433ee3a5f6
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:0b25f331d6e49af337ebec5602cf7eed03f7aa557fb111c044fd05025cfe9e33
 - kind: project-relative
   target: claude
   value: .claude/skills/executing-plans/scripts/task-start
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:f833693c8fce3700fc9f841562d80f8015cd40f652c168a3405ac3e46947a1fe
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:285c5126779fb5c30456ab3c1808999c7707cb0c8c31bd012bf634b8641937b5
 - kind: project-relative
   target: claude
   value: .claude/skills/finishing-a-development-branch
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/finishing-a-development-branch/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/finishing-a-development-branch/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9
 - kind: project-relative
   target: claude
   value: .claude/skills/receiving-code-review
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/receiving-code-review/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/receiving-code-review/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438
 - kind: project-relative
   target: claude
@@ -1002,26 +1043,35 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/requesting-code-review/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/requesting-code-review/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331
 - kind: project-relative
   target: claude
   value: .claude/skills/requesting-code-review/code-reviewer.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb
 - kind: project-relative
   target: claude
@@ -1029,53 +1079,71 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/subagent-driven-development/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/subagent-driven-development/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:ba41f697136cba88a7962d60c8e2f97488ba04a8688b1d0fbeb27f6953808e75
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:f1fb1d55d7d3b98b35c6991851fbdcb8183ea9c72fa95e87513e3e643eb6d25c
 - kind: project-relative
   target: claude
   value: .claude/skills/subagent-driven-development/implementer-prompt.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:81dd9d5a3fb0b09b96b5829f03b9796842f3199ef7591d1ba1c2db2a515f64d0
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:b8ddb561a3a0e881be025f89f96978d9bacd9c07e117a4f75104362534f8b2f0
 - kind: project-relative
   target: claude
   value: .claude/skills/subagent-driven-development/re-review-prompt.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:0828a5e9cbb12ba49f14621dd8c3953c48c0fc383e75bb5494f055ed0d6d824f
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:ad54d0a10f1c2c8e656456e0a46e654af5dfe5ee6bcef63428cfd69b8dcd9311
 - kind: project-relative
   target: claude
   value: .claude/skills/subagent-driven-development/references/batching.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:b54dc7e23dbfb90db89bcb2fb3af591aabf6a271a165fbc0da4c6f9439980eac
+- kind: project-relative
+  target: claude
+  value: .claude/skills/subagent-driven-development/references/branch-guard.md
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:e411798d30dbc55beda46011ed4100e578b823d304d3804f66648b08ceeddffc
 - kind: project-relative
   target: claude
   value: .claude/skills/subagent-driven-development/references/cannot-verify.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:e698713a15e0eabf1a2ab26ffe1bb04bf70c9d6d2e2060d44a0f9a1bdd4408bf
 - kind: project-relative
   target: claude
@@ -1083,26 +1151,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:09c5d32e8e927b167ac7ccd3d71825143d320c27b2b7e3e2a63d1e8b37059b3a
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:800f8f406660c859b2d5d2a24e5100d5f567e2e32f0a1063da92489d568184cb
 - kind: project-relative
   target: claude
   value: .claude/skills/subagent-driven-development/references/fix-loop.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:eafff1f801af2ced86e8761f3eeef04b701860d986ba5d0a8b20d506a75104bb
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:1938ce707915efc44021e563ebc29666329e20ad861b6c50b89f305b8f4e8d8b
 - kind: project-relative
   target: claude
   value: .claude/skills/subagent-driven-development/references/handling-reports.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:8f759cdd4936220c38aab05b6d6c48c6df8ac8f146b0f37a6d2facbf87133c67
 - kind: project-relative
   target: claude
@@ -1110,8 +1178,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:3ea21c5fc1af1a190ac8a9d19ceb0849b47bf2ffe27b87dffcc21b6a0539776c
 - kind: project-relative
   target: claude
@@ -1119,8 +1187,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:ff6e38bde2276faa2a7e93513086caded0ea10edbf2ec7f349a7e3b0d7c668c4
 - kind: project-relative
   target: claude
@@ -1128,71 +1196,80 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:f9275175b2276b1d5fdb1bae0bedaadd2a950659b7c6f311ea37ff85e1861b1f
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:de0843ce7daa96ef261240557771a86c39a9356d42f1548939c50c6fbc29cbae
+- kind: project-relative
+  target: claude
+  value: .claude/skills/subagent-driven-development/scripts/sdd-repo
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:6f8256a776968d394bae679572e41ce572fd45c72074b98f9a8eb8b4f160e06f
 - kind: project-relative
   target: claude
   value: .claude/skills/subagent-driven-development/scripts/sdd-workspace
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:4fd9770e7a49b6bde488c0e92bac1b3bd01fcbdaf8f06b6c4efbe3a1abd99f86
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:3cfcc391e7239daa7818c234f524ef076b8a588a9805cb297d52ae4f5fb3b8d6
 - kind: project-relative
   target: claude
   value: .claude/skills/subagent-driven-development/scripts/task-brief
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:cc563538e09abf719b34ddf4b2fa7a65cf3b301729039dbfa923cb060f729146
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:bb37c1394cbe6509b0cdcacc775fe1cb7e854405892f36c4be1b17025094961b
 - kind: project-relative
   target: claude
   value: .claude/skills/subagent-driven-development/task-reviewer-prompt.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:bfed55c8f19d0ff6ed57b0fe09127c92890e9311c6c73917129598826bf9ebe8
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:61a04c2fb29907887d8babee1594f5e35ae26d461e7e584f5b7c283215165e08
 - kind: project-relative
   target: claude
   value: .claude/skills/systematic-debugging
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
 - kind: project-relative
   target: claude
-  value: .claude/skills/systematic-debugging/CREATION-LOG.md
+  value: .claude/skills/systematic-debugging/LICENSE
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:c24733a5b1821bd6bed1fc950261f0b9f4e90097e0bbb96459d8179713730789
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/systematic-debugging/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8
 - kind: project-relative
   target: claude
   value: .claude/skills/systematic-debugging/condition-based-waiting-example.ts
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e
 - kind: project-relative
   target: claude
@@ -1200,26 +1277,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:e89fec8400d6cd50f43407cec9fab50976ba4d55d0ec2eb51c0bd68036b54c26
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:e8318032f57e4c93727f426a4a54c7ece688b5e5303061f8bf987d0c926918bd
 - kind: project-relative
   target: claude
   value: .claude/skills/systematic-debugging/defense-in-depth.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:1e175fb86fc357e58c6aebf5441e481e1b7868b4380c0456b63a17eefbd18ba7
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:09859b8ddde6fc68802c82565308403f9e19dbd8014c9760be6160dcf25f6f41
 - kind: project-relative
   target: claude
   value: .claude/skills/systematic-debugging/find-polluter.sh
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c
 - kind: project-relative
   target: claude
@@ -1227,62 +1304,35 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8
-- kind: project-relative
-  target: claude
-  value: .claude/skills/systematic-debugging/test-academic.md
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:fe2ba480d78ac0d686dc025f41c2a32a43d642bf533f91b0c6053a04d35d6486
-- kind: project-relative
-  target: claude
-  value: .claude/skills/systematic-debugging/test-pressure-1.md
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:0b6a915db0054577819834c79be9eb614e97bddba10d73768e1fbe91cfed048a
-- kind: project-relative
-  target: claude
-  value: .claude/skills/systematic-debugging/test-pressure-2.md
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:b2030aeffba07050e8ad573ddf87486457c4a016a786bb326235bebd856f2016
-- kind: project-relative
-  target: claude
-  value: .claude/skills/systematic-debugging/test-pressure-3.md
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:96b50a52e2c7989c9cf20fb752c47c1e9a3a70dc362f8f7989f8f5b64dac7708
 - kind: project-relative
   target: claude
   value: .claude/skills/test-driven-development
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/test-driven-development/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/test-driven-development/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d
 - kind: project-relative
   target: claude
@@ -1290,8 +1340,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:51471c853306ff92ca8bb41dcaea05f31c0e46b03651f8f3c99754b7172f4ae1
 - kind: project-relative
   target: claude
@@ -1299,35 +1349,53 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/using-git-worktrees/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/using-git-worktrees/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:6bbbcfc3efe0babb016239d0a9faa487a5dc4714e4a20f45994c19950a3ecdd0
 - kind: project-relative
   target: claude
   value: .claude/skills/using-superpowers
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/using-superpowers/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/using-superpowers/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba
 - kind: project-relative
   target: claude
@@ -1335,8 +1403,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0
 - kind: project-relative
   target: claude
@@ -1344,53 +1412,53 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:21479a3fee27448cab8748a3b5687e53bb257883bda9c070426f9a1ab5cebf1b
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:5a7c8f2c9581525601cdbb572cec33fe318ff74f7bdc21c93eed33204462713e
 - kind: project-relative
   target: claude
   value: .claude/skills/using-superpowers/references/codex-tools.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:43985d1b0920c09da26abceba33497721ba588949924d5f8a3ef658463e299a3
 - kind: project-relative
   target: claude
   value: .claude/skills/using-superpowers/references/gemini-tools.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:3bfd8e6e168458f2d1096f293c4b62d2ae445d4130f7de58c6327b2625fba0b9
 - kind: project-relative
   target: claude
   value: .claude/skills/using-superpowers/references/hermes-tools.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:994ba908f7555ddae085188612348790049d1b44d0e43243ee9fbfb6ffd62956
 - kind: project-relative
   target: claude
   value: .claude/skills/using-superpowers/references/muse-tools.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:5a1da5c575fe18456ca71cd47ebfd8a38c745f8d82a67fe64d5b83080000eeb3
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:388630c08b649d79b1e16c49ba6a9a9f7716a55f8f5672be03c043d51c358916
 - kind: project-relative
   target: claude
   value: .claude/skills/using-superpowers/references/pi-tools.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5
 - kind: project-relative
   target: claude
@@ -1398,17 +1466,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/verification-before-completion/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/verification-before-completion/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3
 - kind: project-relative
   target: claude
@@ -1416,44 +1493,62 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/writing-plans/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/writing-plans/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b
 - kind: project-relative
   target: claude
   value: .claude/skills/writing-skills
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/writing-skills/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: claude
   value: .claude/skills/writing-skills/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:516999ff95e3bd19fd80301ae2f42b7b15f8de8076c3156b693e1ffd5a25e496
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233
 - kind: project-relative
   target: claude
   value: .claude/skills/writing-skills/references/CLAUDE_MD_TESTING.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:0b379a3415e185d3c434b3ad283d8aa132f3022c2a4f210f168865b5986bcef0
 - kind: project-relative
   target: claude
@@ -1461,8 +1556,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:217629b356c09c9bd11017c9788e8fc654ca1b32c92d4a51cd490e16dd65e59a
 - kind: project-relative
   target: claude
@@ -1470,26 +1565,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:9397023e6bc85b556a57f3097371363bf03e28e755c57f403f470bcda90e0a23
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:9423fe353eb4772fe9b6b899714a7ce5969426496d48873953a1513579a5c576
 - kind: project-relative
   target: claude
   value: .claude/skills/writing-skills/references/discovery.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:c6bbc74af3be90f693f7cbc986af6fa94e8df75f65109b52e96032587f5b92af
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:18f7312e871cacdd7fbd687079a77f5bd2c03439a5a72a59611f47e3fba18657
 - kind: project-relative
   target: claude
   value: .claude/skills/writing-skills/references/flowcharts.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:8b1f542391f274f0d33f3457ac099a3d317d6877eaa3b8d3b1ebef151b55fda7
 - kind: project-relative
   target: claude
@@ -1497,8 +1592,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694
 - kind: project-relative
   target: claude
@@ -1506,8 +1601,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:a51bc9bf75189ea73a27b3fb504a2fdfdb966fb1f7f1cdf03203230a216ccc03
 - kind: project-relative
   target: claude
@@ -1515,44 +1610,53 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:ed8a6862c085900135962390530d9dc7637ad6d650b4324ce3b051287a5c3f22
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:1b2c3c8bf545021e843c90ef36b233e13367a550f8e6368a4e6bb1521f4ca757
 - kind: project-relative
   target: claude
   value: .claude/skills/writing-skills/render-graphs.js
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:c7f412cc629461c4d10287e668731874c0497707023e3e3f74a5355eb2cee196
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:7e5592ceb3182a8b79b751d719550a8a6f0216270e9cc3ca0a80426e52d94454
 - kind: project-relative
   target: codex
   value: .agents/skills/brainstorming
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/brainstorming/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/brainstorming/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:61a7ef918652108c76a3fd01e02dd92d39996c6b46d4cb2819cbd03f6c45e46a
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3
 - kind: project-relative
   target: codex
   value: .agents/skills/brainstorming/builder-check-prompt.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:36d51a4723d6f0a3ce5811a0ea3b3a8424f07533947e1355f5d8cb8cce40c55e
 - kind: project-relative
   target: codex
@@ -1560,26 +1664,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:6a8a4e58bd6a44b904e2e3c57de774481d909204597e1498de53f1b2fecc4c4e
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:82b828d8cb1551238550355eff264e065482272961457e226598b25f9fb9cf0a
 - kind: project-relative
   target: codex
   value: .agents/skills/brainstorming/scripts/helper.js
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:43c6d69954a46ec34a2a262bcc62a9a7e83e839c739f199cb72646d397c686e3
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:e295414bfd3e8c96fa8b805bdff987d07df32499506bc371b91b67b89b89d7c3
 - kind: project-relative
   target: codex
   value: .agents/skills/brainstorming/scripts/server.cjs
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:763abf96510e0b892a1141397b31aa82ef900cf87ed34dde94bc8782baf4a7ca
 - kind: project-relative
   target: codex
@@ -1587,17 +1691,17 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:a4e5ae84275bcaacd2f84345afeabe59cf7b00ba080e123da7cc1fb226f12847
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:e017fb924d456497e1ebc903dd59e8f06dfaef922b436e5bd02f9c128b7a5048
 - kind: project-relative
   target: codex
   value: .agents/skills/brainstorming/scripts/stop-server.sh
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:0b5ccbbd57f62d3ed88993f7940b5ee0e5c0fc9b21c550c623da4f6292e47daf
 - kind: project-relative
   target: codex
@@ -1605,44 +1709,53 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:6ffcb038b53254bd31debaa15e12dcd4ff24bd63d690e0b644ac6396701cf2e2
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:508018aaf70a317f74b3c74e6c8f8f32aecf8f05765826fd909a26a1b3cd3cc9
 - kind: project-relative
   target: codex
   value: .agents/skills/diagnosing-superpowers
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/diagnosing-superpowers/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/diagnosing-superpowers/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:3143de8695c5a2d63e8b1675f33837578076f464deb127c2ebdd0b46fceef886
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601
 - kind: project-relative
   target: codex
   value: .agents/skills/diagnosing-superpowers/prompts/analyst-common.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:88801c36070be2a54a8a9a29632b01ab21db053e2e76ee49b5252a9b74ca4090
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:ea5f9019161fc53b4aa13678e708d871d67371f0cd0dedc0410cadf7501c981f
 - kind: project-relative
   target: codex
   value: .agents/skills/diagnosing-superpowers/prompts/cost-and-time.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:fe97a66d4db3b436816ef82694bda413b522b3a862dd41978da01e358fffecc4
 - kind: project-relative
   target: codex
@@ -1650,8 +1763,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:1dcbab82033598a2e9c9ee42e950d4b1822d2c871c02cef9e102cdd5cbbda113
 - kind: project-relative
   target: codex
@@ -1659,8 +1772,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:749d11cf678f379ed77a29274cad456634e0284aa523639a1a214a9f2b986eb1
 - kind: project-relative
   target: codex
@@ -1668,8 +1781,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:895027f2dfa4b1b8bcdb7ac9aec8d45a80bff212fad6ec6cad5ab38fa68322f5
 - kind: project-relative
   target: codex
@@ -1677,8 +1790,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:e800e38d8b7752c212c76c5c3ed75cd78b749684263ea0c313586f26af6f4b5c
 - kind: project-relative
   target: codex
@@ -1686,35 +1799,35 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:5cc48f05a7f81f5f7e05e0c7ceafc0fb8774bcaf75fe88dcb5c7e408026c70ad
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:ad8a8d26d3b3140a97147bc5533a057679dcefd0f430a699bdcf1bd80da553e4
 - kind: project-relative
   target: codex
   value: .agents/skills/diagnosing-superpowers/prompts/scrub.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:854cb3320cc5377b493cea2f72519d67983464882db68a0f408a7d0a0f040b8c
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:8d5d10ca00740d4694dfd525a674c087620bbabc305f932ab470b50f9ebaef94
 - kind: project-relative
   target: codex
   value: .agents/skills/diagnosing-superpowers/prompts/similar-session.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:b190f713b463df2bb5ec3914647e204074d1bd50643a53159db6d13cace916c1
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:96b144a84af96bb154c052133aa40c8827450aef182a3f8420a826f11308d205
 - kind: project-relative
   target: codex
   value: .agents/skills/diagnosing-superpowers/prompts/skill-timeline.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:45d604d583b57a77b9033eced8eb875ef342af70fcd66cf7d15c6dc89964890f
 - kind: project-relative
   target: codex
@@ -1722,8 +1835,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:1f2d1f048aff7b8b400006301f1ce8c232ecc7e9d5f705af27a849b2c03ea2e7
 - kind: project-relative
   target: codex
@@ -1731,35 +1844,35 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:e6be2bd3495f454d4bedee9484d728d245d1fa656e11fc4ceec5693c16e4730a
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:10e18ebff744536d5f1eef5b98a4fe142560a47e2402d944b7786c5378e3b8b8
 - kind: project-relative
   target: codex
   value: .agents/skills/diagnosing-superpowers/references/github-issues.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:d26ef9197b4a6ae5159ae6d11abd162bcc624d95fc7ccf508e07b68f916a1b19
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:63b2b837ab29d54259cde4da4abbb9923d18154db2088809c288930355062946
 - kind: project-relative
   target: codex
   value: .agents/skills/diagnosing-superpowers/references/redaction-policy.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:96b16f47074838fe2d7e609577d6f8b0ad460f8378b281a3f96ee23cb5a08bde
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:2a5f1b52b8eba457a840daf979fbd6bc6793e2b27544f7e3799d26760ee77e21
 - kind: project-relative
   target: codex
   value: .agents/skills/diagnosing-superpowers/references/session-discovery.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:6d1dced083e5d978448a78df298cf515531b0eb39b2854a4a2afbffeb69a7435
 - kind: project-relative
   target: codex
@@ -1767,8 +1880,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:2e6ddc6b106028d5ebd00a50ad93a77111d675c219ee1273cd0857869e8d51ec
 - kind: project-relative
   target: codex
@@ -1776,8 +1889,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:597892462be83bc478536ec91f7c285f6dd25d119c560734a3a180fe8471301d
 - kind: project-relative
   target: codex
@@ -1785,17 +1898,17 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:afd21779e5de5bc5adfe2f5a50a04e44ab8d50d9ad0f829243de248d6f023eed
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:594b1076a739d174027f8ac59cc85f06164f717d356543f965ffc14564f8e539
 - kind: project-relative
   target: codex
   value: .agents/skills/diagnosing-superpowers/templates/report.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:38295d0fd785e8608f330815c59ebd7047942002ec7085aecbed54681f56b0c1
 - kind: project-relative
   target: codex
@@ -1803,17 +1916,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/dispatching-parallel-agents/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/dispatching-parallel-agents/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c
 - kind: project-relative
   target: codex
@@ -1821,71 +1943,98 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/executing-plans/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/executing-plans/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:0affc661f5030942f09c9d67ab5ff769a1ef284028fc251f7e5ff284b15b154c
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e
 - kind: project-relative
   target: codex
   value: .agents/skills/executing-plans/scripts/task-done
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:d0d4f2397c85a4426443ea955e699ef12568b41b408ec6122d4ec2433ee3a5f6
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:0b25f331d6e49af337ebec5602cf7eed03f7aa557fb111c044fd05025cfe9e33
 - kind: project-relative
   target: codex
   value: .agents/skills/executing-plans/scripts/task-start
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:f833693c8fce3700fc9f841562d80f8015cd40f652c168a3405ac3e46947a1fe
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:285c5126779fb5c30456ab3c1808999c7707cb0c8c31bd012bf634b8641937b5
 - kind: project-relative
   target: codex
   value: .agents/skills/finishing-a-development-branch
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/finishing-a-development-branch/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/finishing-a-development-branch/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9
 - kind: project-relative
   target: codex
   value: .agents/skills/receiving-code-review
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/receiving-code-review/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/receiving-code-review/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438
 - kind: project-relative
   target: codex
@@ -1893,26 +2042,35 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/requesting-code-review/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/requesting-code-review/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331
 - kind: project-relative
   target: codex
   value: .agents/skills/requesting-code-review/code-reviewer.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb
 - kind: project-relative
   target: codex
@@ -1920,53 +2078,71 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/subagent-driven-development/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/subagent-driven-development/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:ba41f697136cba88a7962d60c8e2f97488ba04a8688b1d0fbeb27f6953808e75
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:f1fb1d55d7d3b98b35c6991851fbdcb8183ea9c72fa95e87513e3e643eb6d25c
 - kind: project-relative
   target: codex
   value: .agents/skills/subagent-driven-development/implementer-prompt.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:81dd9d5a3fb0b09b96b5829f03b9796842f3199ef7591d1ba1c2db2a515f64d0
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:b8ddb561a3a0e881be025f89f96978d9bacd9c07e117a4f75104362534f8b2f0
 - kind: project-relative
   target: codex
   value: .agents/skills/subagent-driven-development/re-review-prompt.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:0828a5e9cbb12ba49f14621dd8c3953c48c0fc383e75bb5494f055ed0d6d824f
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:ad54d0a10f1c2c8e656456e0a46e654af5dfe5ee6bcef63428cfd69b8dcd9311
 - kind: project-relative
   target: codex
   value: .agents/skills/subagent-driven-development/references/batching.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:b54dc7e23dbfb90db89bcb2fb3af591aabf6a271a165fbc0da4c6f9439980eac
+- kind: project-relative
+  target: codex
+  value: .agents/skills/subagent-driven-development/references/branch-guard.md
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:e411798d30dbc55beda46011ed4100e578b823d304d3804f66648b08ceeddffc
 - kind: project-relative
   target: codex
   value: .agents/skills/subagent-driven-development/references/cannot-verify.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:e698713a15e0eabf1a2ab26ffe1bb04bf70c9d6d2e2060d44a0f9a1bdd4408bf
 - kind: project-relative
   target: codex
@@ -1974,26 +2150,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:09c5d32e8e927b167ac7ccd3d71825143d320c27b2b7e3e2a63d1e8b37059b3a
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:800f8f406660c859b2d5d2a24e5100d5f567e2e32f0a1063da92489d568184cb
 - kind: project-relative
   target: codex
   value: .agents/skills/subagent-driven-development/references/fix-loop.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:eafff1f801af2ced86e8761f3eeef04b701860d986ba5d0a8b20d506a75104bb
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:1938ce707915efc44021e563ebc29666329e20ad861b6c50b89f305b8f4e8d8b
 - kind: project-relative
   target: codex
   value: .agents/skills/subagent-driven-development/references/handling-reports.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:8f759cdd4936220c38aab05b6d6c48c6df8ac8f146b0f37a6d2facbf87133c67
 - kind: project-relative
   target: codex
@@ -2001,8 +2177,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:3ea21c5fc1af1a190ac8a9d19ceb0849b47bf2ffe27b87dffcc21b6a0539776c
 - kind: project-relative
   target: codex
@@ -2010,8 +2186,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:ff6e38bde2276faa2a7e93513086caded0ea10edbf2ec7f349a7e3b0d7c668c4
 - kind: project-relative
   target: codex
@@ -2019,71 +2195,80 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:f9275175b2276b1d5fdb1bae0bedaadd2a950659b7c6f311ea37ff85e1861b1f
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:de0843ce7daa96ef261240557771a86c39a9356d42f1548939c50c6fbc29cbae
+- kind: project-relative
+  target: codex
+  value: .agents/skills/subagent-driven-development/scripts/sdd-repo
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:6f8256a776968d394bae679572e41ce572fd45c72074b98f9a8eb8b4f160e06f
 - kind: project-relative
   target: codex
   value: .agents/skills/subagent-driven-development/scripts/sdd-workspace
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:4fd9770e7a49b6bde488c0e92bac1b3bd01fcbdaf8f06b6c4efbe3a1abd99f86
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:3cfcc391e7239daa7818c234f524ef076b8a588a9805cb297d52ae4f5fb3b8d6
 - kind: project-relative
   target: codex
   value: .agents/skills/subagent-driven-development/scripts/task-brief
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:cc563538e09abf719b34ddf4b2fa7a65cf3b301729039dbfa923cb060f729146
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:bb37c1394cbe6509b0cdcacc775fe1cb7e854405892f36c4be1b17025094961b
 - kind: project-relative
   target: codex
   value: .agents/skills/subagent-driven-development/task-reviewer-prompt.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:bfed55c8f19d0ff6ed57b0fe09127c92890e9311c6c73917129598826bf9ebe8
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:61a04c2fb29907887d8babee1594f5e35ae26d461e7e584f5b7c283215165e08
 - kind: project-relative
   target: codex
   value: .agents/skills/systematic-debugging
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
 - kind: project-relative
   target: codex
-  value: .agents/skills/systematic-debugging/CREATION-LOG.md
+  value: .agents/skills/systematic-debugging/LICENSE
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:c24733a5b1821bd6bed1fc950261f0b9f4e90097e0bbb96459d8179713730789
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/systematic-debugging/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8
 - kind: project-relative
   target: codex
   value: .agents/skills/systematic-debugging/condition-based-waiting-example.ts
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e
 - kind: project-relative
   target: codex
@@ -2091,26 +2276,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:e89fec8400d6cd50f43407cec9fab50976ba4d55d0ec2eb51c0bd68036b54c26
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:e8318032f57e4c93727f426a4a54c7ece688b5e5303061f8bf987d0c926918bd
 - kind: project-relative
   target: codex
   value: .agents/skills/systematic-debugging/defense-in-depth.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:1e175fb86fc357e58c6aebf5441e481e1b7868b4380c0456b63a17eefbd18ba7
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:09859b8ddde6fc68802c82565308403f9e19dbd8014c9760be6160dcf25f6f41
 - kind: project-relative
   target: codex
   value: .agents/skills/systematic-debugging/find-polluter.sh
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c
 - kind: project-relative
   target: codex
@@ -2118,62 +2303,35 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8
-- kind: project-relative
-  target: codex
-  value: .agents/skills/systematic-debugging/test-academic.md
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:fe2ba480d78ac0d686dc025f41c2a32a43d642bf533f91b0c6053a04d35d6486
-- kind: project-relative
-  target: codex
-  value: .agents/skills/systematic-debugging/test-pressure-1.md
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:0b6a915db0054577819834c79be9eb614e97bddba10d73768e1fbe91cfed048a
-- kind: project-relative
-  target: codex
-  value: .agents/skills/systematic-debugging/test-pressure-2.md
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:b2030aeffba07050e8ad573ddf87486457c4a016a786bb326235bebd856f2016
-- kind: project-relative
-  target: codex
-  value: .agents/skills/systematic-debugging/test-pressure-3.md
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:96b50a52e2c7989c9cf20fb752c47c1e9a3a70dc362f8f7989f8f5b64dac7708
 - kind: project-relative
   target: codex
   value: .agents/skills/test-driven-development
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/test-driven-development/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/test-driven-development/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d
 - kind: project-relative
   target: codex
@@ -2181,8 +2339,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:51471c853306ff92ca8bb41dcaea05f31c0e46b03651f8f3c99754b7172f4ae1
 - kind: project-relative
   target: codex
@@ -2190,35 +2348,53 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/using-git-worktrees/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/using-git-worktrees/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:6bbbcfc3efe0babb016239d0a9faa487a5dc4714e4a20f45994c19950a3ecdd0
 - kind: project-relative
   target: codex
   value: .agents/skills/using-superpowers
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/using-superpowers/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/using-superpowers/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba
 - kind: project-relative
   target: codex
@@ -2226,8 +2402,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0
 - kind: project-relative
   target: codex
@@ -2235,53 +2411,53 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:21479a3fee27448cab8748a3b5687e53bb257883bda9c070426f9a1ab5cebf1b
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:5a7c8f2c9581525601cdbb572cec33fe318ff74f7bdc21c93eed33204462713e
 - kind: project-relative
   target: codex
   value: .agents/skills/using-superpowers/references/codex-tools.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:43985d1b0920c09da26abceba33497721ba588949924d5f8a3ef658463e299a3
 - kind: project-relative
   target: codex
   value: .agents/skills/using-superpowers/references/gemini-tools.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:3bfd8e6e168458f2d1096f293c4b62d2ae445d4130f7de58c6327b2625fba0b9
 - kind: project-relative
   target: codex
   value: .agents/skills/using-superpowers/references/hermes-tools.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:994ba908f7555ddae085188612348790049d1b44d0e43243ee9fbfb6ffd62956
 - kind: project-relative
   target: codex
   value: .agents/skills/using-superpowers/references/muse-tools.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:5a1da5c575fe18456ca71cd47ebfd8a38c745f8d82a67fe64d5b83080000eeb3
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:388630c08b649d79b1e16c49ba6a9a9f7716a55f8f5672be03c043d51c358916
 - kind: project-relative
   target: codex
   value: .agents/skills/using-superpowers/references/pi-tools.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5
 - kind: project-relative
   target: codex
@@ -2289,17 +2465,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/verification-before-completion/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/verification-before-completion/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3
 - kind: project-relative
   target: codex
@@ -2307,44 +2492,62 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/writing-plans/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/writing-plans/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b
 - kind: project-relative
   target: codex
   value: .agents/skills/writing-skills
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/writing-skills/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400
 - kind: project-relative
   target: codex
   value: .agents/skills/writing-skills/SKILL.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:516999ff95e3bd19fd80301ae2f42b7b15f8de8076c3156b693e1ffd5a25e496
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233
 - kind: project-relative
   target: codex
   value: .agents/skills/writing-skills/references/CLAUDE_MD_TESTING.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:0b379a3415e185d3c434b3ad283d8aa132f3022c2a4f210f168865b5986bcef0
 - kind: project-relative
   target: codex
@@ -2352,8 +2555,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:217629b356c09c9bd11017c9788e8fc654ca1b32c92d4a51cd490e16dd65e59a
 - kind: project-relative
   target: codex
@@ -2361,26 +2564,26 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:9397023e6bc85b556a57f3097371363bf03e28e755c57f403f470bcda90e0a23
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:9423fe353eb4772fe9b6b899714a7ce5969426496d48873953a1513579a5c576
 - kind: project-relative
   target: codex
   value: .agents/skills/writing-skills/references/discovery.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:c6bbc74af3be90f693f7cbc986af6fa94e8df75f65109b52e96032587f5b92af
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:18f7312e871cacdd7fbd687079a77f5bd2c03439a5a72a59611f47e3fba18657
 - kind: project-relative
   target: codex
   value: .agents/skills/writing-skills/references/flowcharts.md
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:8b1f542391f274f0d33f3457ac099a3d317d6877eaa3b8d3b1ebef151b55fda7
 - kind: project-relative
   target: codex
@@ -2388,8 +2591,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694
 - kind: project-relative
   target: codex
@@ -2397,8 +2600,8 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
   content_hash: sha256:a51bc9bf75189ea73a27b3fb504a2fdfdb966fb1f7f1cdf03203230a216ccc03
 - kind: project-relative
   target: codex
@@ -2406,63 +2609,18 @@ deployments:
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:ed8a6862c085900135962390530d9dc7637ad6d650b4324ce3b051287a5c3f22
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:1b2c3c8bf545021e843c90ef36b233e13367a550f8e6368a4e6bb1521f4ca757
 - kind: project-relative
   target: codex
   value: .agents/skills/writing-skills/render-graphs.js
   runtime: null
   scope: project
   owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:c7f412cc629461c4d10287e668731874c0497707023e3e3f74a5355eb2cee196
-- kind: project-relative
-  target: codex
-  value: .codex/hooks/superpowers/hooks/run-hook.cmd
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:d1fcecfe19df2d083994803f73417710f745bd96c0938f594f87096005b1e403
-- kind: project-relative
-  target: codex
-  value: .codex/hooks/superpowers/hooks/session-start
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:5c15e62a90ed13ad8e4b3561148c54c26c6ee28b41ec3a55a241f68b400d886d
-- kind: project-relative
-  target: copilot
-  value: .github/hooks/scripts/superpowers/hooks/run-hook.cmd
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:d1fcecfe19df2d083994803f73417710f745bd96c0938f594f87096005b1e403
-- kind: project-relative
-  target: copilot
-  value: .github/hooks/scripts/superpowers/hooks/session-start
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:5c15e62a90ed13ad8e4b3561148c54c26c6ee28b41ec3a55a241f68b400d886d
-- kind: project-relative
-  target: copilot
-  value: .github/hooks/superpowers-hooks.json
-  runtime: null
-  scope: project
-  owners:
-  - obra/superpowers
-  active_owner: obra/superpowers
-  content_hash: sha256:af6432012a1b5a0b1644cf05d13acfac69c6671dbf12d0bf08cd8acc062d979d
+  - obra/superpowers/skills
+  active_owner: obra/superpowers/skills
+  content_hash: sha256:7e5592ceb3182a8b79b751d719550a8a6f0216270e9cc3ca0a80426e52d94454
 - kind: project-relative
   target: copilot
   value: .github/instructions/apm-plugins.instructions.md
@@ -2471,7 +2629,7 @@ deployments:
   owners:
   - rohta/apm-config/base
   active_owner: rohta/apm-config/base
-  content_hash: sha256:8698c902bcb3e82c4f6078b43d41b6fe704dd59fa6978e041ff33802c7668f85
+  content_hash: sha256:b2d9372eb3117feeedc374b13db952779a7575979481837d402de4b25d250414
 - kind: project-relative
   target: copilot
   value: .github/instructions/apm-workflow.instructions.md
@@ -2480,7 +2638,7 @@ deployments:
   owners:
   - rohta/apm-config/base
   active_owner: rohta/apm-config/base
-  content_hash: sha256:4ba7dc2ffbe45c2d319b6f855f86c55f5ef5778c715d149caab84231b0f2555c
+  content_hash: sha256:a77fca7526587d384376917c7fcb29b37b7230ec3a479ab4b0db0e47df900ef6
 - kind: project-relative
   target: copilot
   value: .github/instructions/code-review-generic.instructions.md
@@ -2534,7 +2692,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:e4d1c252de1773dfe9aa7d7fa2a4f63e6ee9f07fa04cebabca3ff9a1ad72da1a
+  content_hash: sha256:8dc101e1f7b06f064e054d79a1a7805cff213ff484ac171b762aa428b4fcec54
 - kind: project-relative
   target: copilot
   value: .github/instructions/local-dev-workflow.instructions.md
@@ -2543,7 +2701,7 @@ deployments:
   owners:
   - rohta/apm-config/base
   active_owner: rohta/apm-config/base
-  content_hash: sha256:f5a8670f7b7d6a0b23bac1443948fd472551cf5ef44ffab853048076dfd38f6d
+  content_hash: sha256:6cd6b154618cf432f0f8bfc14e6244230567a89a03df9937946f2197d4dd9031
 - kind: project-relative
   target: copilot
   value: .github/instructions/mcp-servers.instructions.md
@@ -2552,7 +2710,7 @@ deployments:
   owners:
   - rohta/apm-config/mcp-toolkit
   active_owner: rohta/apm-config/mcp-toolkit
-  content_hash: sha256:2373bbfa83fd487cc1ce6917697fa35e2f7f813731e706c5d45c72f95a513a96
+  content_hash: sha256:ff63204bbf7f2501aad5fb9fd25fa5985eb6323758e66010479762c90f60ab53
 - kind: project-relative
   target: copilot
   value: .github/instructions/pr-review.instructions.md
@@ -2579,7 +2737,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:480171b1e6c5d60f2d035072f5208210897d5e3b42ec5928ecc065b9bcb55a7e
+  content_hash: sha256:94e0a9add54c646627378dcd6866ce4b15d8c2cc5dbde92bb21ca197bcd6466e
 - kind: project-relative
   target: copilot
   value: .github/instructions/styling.instructions.md
@@ -2606,7 +2764,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:9c13ff9e8f7ff92523f00d7ddd7a5ac77bcba9ebbcd2fd720973624eba10770b
+  content_hash: sha256:66610d7a9dc8892f9ba0f34bffe9fa436132c3f7d9134a4d58ce9203d839b986
 - kind: uri
   target: mcp
   value: context7
@@ -2615,7 +2773,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:828cc04f4f935aaada15702ddbbf02d900fa4acf3edc564cdcb07a46a9f140e2
+  content_hash: sha256:15c1e5fdd8e88fd9c68978110557f95c512d1d9fe39aa940130b801562378cbc
 - kind: uri
   target: mcp
   value: deepwiki
@@ -2642,7 +2800,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:560dd2f534816506145f8edd0cb3764867cb881fc2e0bb6ee7f05db028420b35
+  content_hash: sha256:4ea8ffc53a17391ebf00b4a55835bb4635538b642b2276af73868bb024d34d36
 - kind: uri
   target: mcp
   value: context7
@@ -2651,7 +2809,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:fa60e6dc79a61ef277e50885ecca75500ed2410d1a83f861b5eef522b7f2df58
+  content_hash: sha256:4d9bac9b01dd00abf541857a571c4db018d55ba4ef97d70b16630f581e379550
 - kind: uri
   target: mcp
   value: deepwiki
@@ -2678,7 +2836,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:66610d7a9dc8892f9ba0f34bffe9fa436132c3f7d9134a4d58ce9203d839b986
 - kind: uri
   target: mcp
   value: context7
@@ -2687,7 +2845,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:15c1e5fdd8e88fd9c68978110557f95c512d1d9fe39aa940130b801562378cbc
 - kind: uri
   target: mcp
   value: deepwiki
@@ -2696,7 +2854,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:249744af272808eed60999d85c397478f3a08562ea52a198923d8ced4d89d581
 - kind: uri
   target: mcp
   value: serena
@@ -2705,7 +2863,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:a76204b0dc52bee790c0c687214ee9db5fe9f12269a68431a573603b7255fc8a
 mcp_servers:
 - chrome-devtools
 - context7
@@ -2717,7 +2875,7 @@ mcp_configs:
     transport: stdio
     args:
     - -y
-    - chrome-devtools-mcp@1.12.0
+    - chrome-devtools-mcp@1.17.0
     registry: false
     command: npx
   context7:
@@ -2725,7 +2883,7 @@ mcp_configs:
     transport: stdio
     args:
     - -y
-    - '@upstash/context7-mcp@4.4.4'
+    - '@upstash/context7-mcp@4.9.15'
     registry: false
     command: npx
   deepwiki:
@@ -2765,12 +2923,9 @@ mcp_config_provenance:
   deepwiki: apm-config-mcp-toolkit
   serena: apm-config-mcp-toolkit
 local_deployed_files:
-- .claude/rules/feature-spec.md
-- .claude/rules/github-ops.md
 - .claude/rules/lint.md
 - .claude/rules/setup.md
 - .claude/rules/styling.md
-- .claude/rules/typescript.md
 - .github/instructions/feature-spec.instructions.md
 - .github/instructions/github-ops.instructions.md
 - .github/instructions/lint.instructions.md
@@ -2778,15 +2933,12 @@ local_deployed_files:
 - .github/instructions/styling.instructions.md
 - .github/instructions/typescript.instructions.md
 local_deployed_file_hashes:
-  .claude/rules/feature-spec.md: sha256:3225c0f15396f44a9b09882f0e91204255f5643324f952feea73190e4b809551
-  .claude/rules/github-ops.md: sha256:68e2a2eb425ae3bf6c033846ae0d640e411c37bdc6f1efcef84daa41b8dfc680
-  .claude/rules/lint.md: sha256:1ff76e33314db0b04a26b13e3a7e61830f406485ad1da7607dc8b2c655c300d9
-  .claude/rules/setup.md: sha256:2b6e4f1e0a0c714aa294405dc67ab20dd9c089a81945fa25c6291f07fc07fe9e
+  .claude/rules/lint.md: sha256:1c30319d319eecb24c5f8d13221a12323bdde1a4786028ec4a26d9d7306caeae
+  .claude/rules/setup.md: sha256:6152af6d64d3c4a3cdfb228395e1f8913adde1584eb8c6d3449f167d0f2322e7
   .claude/rules/styling.md: sha256:f35e25e78afd7a4b65c19104c999e55fbff12112ec4cba10abe55d3d05b36fce
-  .claude/rules/typescript.md: sha256:6bf8ab3e30dc8184bf63622a9d03c084d17de76aac984fef29a98a6c9defe2d5
   .github/instructions/feature-spec.instructions.md: sha256:c3d55755804fb28045756b95530efd493513d4e94a08a78323c9fb105e908356
   .github/instructions/github-ops.instructions.md: sha256:9b58eed993efdc6e299d0d0627c5baf0e85b21de708623af19b7e56b4b50f331
-  .github/instructions/lint.instructions.md: sha256:e4d1c252de1773dfe9aa7d7fa2a4f63e6ee9f07fa04cebabca3ff9a1ad72da1a
-  .github/instructions/setup.instructions.md: sha256:480171b1e6c5d60f2d035072f5208210897d5e3b42ec5928ecc065b9bcb55a7e
+  .github/instructions/lint.instructions.md: sha256:8dc101e1f7b06f064e054d79a1a7805cff213ff484ac171b762aa428b4fcec54
+  .github/instructions/setup.instructions.md: sha256:94e0a9add54c646627378dcd6866ce4b15d8c2cc5dbde92bb21ca197bcd6466e
   .github/instructions/styling.instructions.md: sha256:cfb5373ec78a677e02ba28c87774ac78a172790aae88eae3b23dd7837398d9b1
   .github/instructions/typescript.instructions.md: sha256:eb50e1ca4f5e22c9fc142e8d112f2635016d8fc872beb870f3e9eb333b9dc392
