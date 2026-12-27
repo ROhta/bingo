@@ -1,30 +1,25 @@
 import DomManipulation from "./domManipulation.ts"
 
-const queryAs = <T extends Element>(selector: string, ctor: abstract new (...args: never[]) => T): T | null => {
+const queryAs = <T extends Element>(selector: string, ctor: abstract new (...args: never[]) => T): T => {
 	const el = document.querySelector(selector)
-	return el instanceof ctor ? el : null
+	if (el instanceof ctor) return el
+	throw new Error(`Check the ID: ${selector}`)
 }
 
-// DOM
-const bingoNumber = queryAs("#bingo-number", HTMLParagraphElement)
 const startButton = queryAs("#start-button", HTMLButtonElement)
-const historyDisplay = queryAs("#history-display", HTMLOListElement)
-const drum = queryAs("#drum", HTMLAudioElement)
-const cymbals = queryAs("#cymbals", HTMLAudioElement)
-const resetDialog = queryAs("#reset-confirm", HTMLDialogElement)
+const doms = new DomManipulation(
+	{
+		bingoNumber: queryAs("#bingo-number", HTMLParagraphElement),
+		startButton,
+		historyDisplay: queryAs("#history-display", HTMLOListElement),
+		drum: queryAs("#drum", HTMLAudioElement),
+		cymbals: queryAs("#cymbals", HTMLAudioElement),
+		resetDialog: queryAs("#reset-confirm", HTMLDialogElement),
+	},
+	"col-2",
+	150,
+)
 
-if (bingoNumber && startButton && historyDisplay && drum && cymbals && resetDialog) {
-	// 可変な設定値を引数として渡す
-	const doms = new DomManipulation(bingoNumber, startButton, historyDisplay, "col-2", drum, cymbals, resetDialog, 150)
-
-	// main
-	startButton.addEventListener("click", async (): Promise<void> => {
-		try {
-			await doms.rouletteButtonAction()
-		} catch (e) {
-			if (e instanceof Error) console.error(e.name, e.message, e.stack)
-		}
-	})
-} else {
-	console.error("Check the IDs!")
-}
+startButton.addEventListener("click", () => {
+	doms.rouletteButtonAction().catch(console.error)
+})
