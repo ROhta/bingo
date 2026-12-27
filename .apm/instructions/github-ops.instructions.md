@@ -13,9 +13,10 @@ applyTo: ".github/**"
 - 放置 Issue/PR の自動削除
 - CodeQL で脆弱性を含むコードの検出 (TypeScript のみ)
 
-### ツールチェーン (node / pnpm)
+### 共通のアクションとワークフロー
 
-CI の node / pnpm は `mise.toml` を SSoT とし、`jdx/mise-action` (コミット SHA ピン・mise 本体は `version: 2026.6.1`) で導入する (`install_args: "node pnpm"` で対象を限定)。apm は CI では使用しないため導入しない。バージョン管理方針の詳細は [`setup.instructions.md`](./setup.instructions.md) を参照。
+- node / pnpm の導入、依存の脆弱性検査、放置 Issue/PR の処理、Dependabot の自動マージは、`ROhta/apm-config` の共通アクションと再利用ワークフローを使う。参照はコミット SHA で固定する。
+- このリポジトリは必須チェックを設定していない。Dependabot の自動マージは、検証ジョブを `needs` に指定して成功を待つ。検証ジョブを増やしたら `needs` にも加える。
 
 ## セキュリティ対策
 

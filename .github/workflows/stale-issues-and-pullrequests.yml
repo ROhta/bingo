@@ -3,11 +3,6 @@ on:
   schedule:
     - cron: "0 0 1 * *"
 
-# デフォルトシェルでパイプエラーを有効化
-defaults:
-  run:
-    shell: bash
-
 # ワークフローが複数起動したら自動キャンセル
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -15,22 +10,7 @@ concurrency:
 
 jobs:
   close-issues:
-    runs-on: ubuntu-latest
     permissions:
       issues: write
       pull-requests: write
-    timeout-minutes: 5
-    steps:
-      - uses: actions/stale@4391f3da665fdf50b6810c1a66712fb9ba21aa93 # v11.0.0
-        with:
-          repo-token: ${{ secrets.GITHUB_TOKEN }}
-          stale-issue-message: "進捗無いからもう少ししたら閉じちゃうよ"
-          close-issue-message: "閉じるよ"
-          exempt-issue-labels: "bug-1 重大バグ"
-          days-before-issue-stale: 180
-          days-before-issue-close: 14
-          stale-pr-message: "進捗無いからもう少ししたら閉じちゃうよ"
-          close-pr-message: "閉じるよ"
-          exempt-pr-labels: "bug-1 重大バグ"
-          days-before-pr-stale: 180
-          days-before-pr-close: 14
+    uses: ROhta/apm-config/.github/workflows/reusable-stale.yml@d9acfd6e44e473b4a84aab1bd569592bec21fe6b
