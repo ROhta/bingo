@@ -1,4 +1,4 @@
-import {fmt, lint} from "@rohta/toolchain-config/vite"
+import {fmt, lint, staged} from "@rohta/toolchain-config/vite"
 import {defineConfig} from "vite-plus"
 
 export default defineConfig({
@@ -14,8 +14,5 @@ export default defineConfig({
 		...fmt,
 		ignorePatterns: [...fmt.ignorePatterns, "src/js/"],
 	},
-	staged: {
-		"*.{ts,mjs,cjs}": ["vp lint --fix", "vp fmt"],
-		"*.{html,css,json,md,yml,yaml}": "vp fmt",
-	},
+	staged,
 })
