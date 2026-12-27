@@ -1,128 +1,98 @@
 import NumberList from "./numberList.ts"
 
-// 固定値は予めメンバ変数として保持する
+interface Elements {
+	bingoNumber: HTMLParagraphElement
+	startButton: HTMLButtonElement
+	historyDisplay: HTMLOListElement
+	drum: HTMLAudioElement
+	cymbals: HTMLAudioElement
+	resetDialog: HTMLDialogElement
+}
+
 export default class DomManipulation {
 	#isStarted = false
 	readonly #numbers = new NumberList()
-	readonly #firstDisplayNumber = "00"
-	readonly #startText = "START"
-	readonly #stopText = "STOP"
-	readonly #bingoNumber: HTMLParagraphElement
-	readonly #startButton: HTMLButtonElement
-	readonly #historyDisplay: HTMLOListElement
-	readonly #historyDisplayClassName: string
-	readonly #drum: HTMLAudioElement
-	readonly #cymbals: HTMLAudioElement
-	readonly #resetDialog: HTMLDialogElement
+	readonly #elements: Elements
+	readonly #historyClassName: string
 	readonly #rouletteInterval: number
 
-	constructor(bingoNumber: HTMLParagraphElement, startButton: HTMLButtonElement, historyDisplay: HTMLOListElement, historyDisplayClassName: string, drum: HTMLAudioElement, cymbals: HTMLAudioElement, resetDialog: HTMLDialogElement, rouletteInterval: number) {
-		if (rouletteInterval <= 0) console.error("Interval should be natural number!")
-
-		this.#bingoNumber = bingoNumber
-		this.#startButton = startButton
-		this.#historyDisplay = historyDisplay
-		this.#historyDisplayClassName = historyDisplayClassName
-		this.#drum = drum
-		this.#cymbals = cymbals
-		this.#resetDialog = resetDialog
+	constructor(elements: Elements, historyClassName: string, rouletteInterval: number) {
+		this.#elements = elements
+		this.#historyClassName = historyClassName
 		this.#rouletteInterval = rouletteInterval
 
-		this.#resetDialog.addEventListener("close", () => {
-			if (this.#resetDialog.returnValue === "ok") this.#performReset()
+		elements.resetDialog.addEventListener("close", () => {
+			if (elements.resetDialog.returnValue === "ok") this.#reset()
 		})
 
-		if (this.#numbers.remainList.length === 0 && this.#numbers.historyList.length === 0) {
-			this.#numbers.resetLists()
-		} else {
-			for (const n of this.#numbers.historyList) this.#addHistory(n)
-		}
+		const {remainList, historyList} = this.#numbers
+		if (remainList.length === 0 && historyList.length === 0) this.#numbers.resetLists()
+		for (const n of historyList) this.#addHistory(n)
 	}
 
 	#zeroPad = (n: number): string => String(n).padStart(2, "0")
 
-	#addHistory = (n: number): void => {
-		const historyNumberElement = document.createElement("li")
-		historyNumberElement.className = this.#historyDisplayClassName
-		historyNumberElement.textContent = this.#zeroPad(n)
-		this.#historyDisplay.append(historyNumberElement)
+	#addHistory(n: number): void {
+		const item = document.createElement("li")
+		item.className = this.#historyClassName
+		item.textContent = this.#zeroPad(n)
+		this.#elements.historyDisplay.append(item)
 	}
 
-	#wait = (ms: number): Promise<void> => new Promise(resolve => setTimeout(resolve, ms))
+	#setStarted(isStarted: boolean): void {
+		this.#isStarted = isStarted
+		this.#elements.startButton.textContent = isStarted ? "STOP" : "START"
+		this.#elements.startButton.ariaPressed = String(isStarted)
+	}
 
-	#performReset = (): void => {
+	#play(audio: HTMLAudioElement): void {
+		audio.currentTime = 0
+		audio.play().catch(console.error)
+	}
+
+	#reset(): void {
+		const {bingoNumber, startButton, historyDisplay, drum} = this.#elements
 		this.#numbers.resetLists()
-		this.#isStarted = false
-
-		this.#historyDisplay.replaceChildren()
-		this.#drum.pause()
-		this.#startButton.textContent = this.#startText
-		this.#startButton.setAttribute("aria-pressed", "false")
-		this.#bingoNumber.textContent = this.#firstDisplayNumber
-		this.#startButton.focus()
+		this.#setStarted(false)
+		historyDisplay.replaceChildren()
+		drum.pause()
+		bingoNumber.textContent = this.#zeroPad(0)
+		startButton.focus()
 	}
 
-	#chooseNumber = (): void => {
-		if (!this.#isStarted) return
-		this.#startButton.textContent = this.#startText
-		this.#startButton.setAttribute("aria-pressed", "false")
-
+	#pickNumber(): {index: number; number: number; remains: number[]} {
 		const remains = this.#numbers.remainList
-		const i = this.#numbers.generateRandomNumber(remains.length)
-		const choosedNumber = remains[i]
-		if (typeof choosedNumber === "number") {
-			this.#numbers.remainList = remains.toSpliced(i, 1)
-			this.#numbers.historyList = [...this.#numbers.historyList, choosedNumber]
-
-			this.#bingoNumber.textContent = this.#zeroPad(choosedNumber)
-			this.#addHistory(choosedNumber)
-		} else {
-			throw new Error("Index out of bounds. Check the method!")
-		}
-
-		this.#drum.pause()
-		this.#cymbals.currentTime = 0
-		void this.#cymbals.play().catch((e: unknown) => {
-			if (e instanceof Error) console.error(e.name, e.message, e.stack)
-		})
-
-		this.#isStarted = false
+		const index = this.#numbers.generateRandomNumber(remains.length)
+		const number = remains[index]
+		if (number === undefined) throw new Error("番号が残っていません")
+		return {index, number, remains}
 	}
 
-	#playRoulette = async (): Promise<void> => {
-		while (this.#isStarted && this.#drum.currentTime < this.#drum.duration) {
-			const rouletteNumber = this.#numbers.remainList.at(this.#numbers.generateRandomNumber(this.#numbers.remainList.length))
-			if (typeof rouletteNumber !== "number") throw new Error("Something is wrong with localStorage!")
-			this.#bingoNumber.textContent = this.#zeroPad(rouletteNumber)
-			await this.#wait(this.#rouletteInterval)
-		}
-		if (!this.#isStarted) return
-		try {
-			this.#chooseNumber()
-		} catch (e) {
-			if (e instanceof Error) throw new Error(e.message, {cause: e})
-		}
+	#chooseNumber(): void {
+		const {bingoNumber, drum, cymbals} = this.#elements
+		this.#setStarted(false)
+		drum.pause()
+
+		const {index, number, remains} = this.#pickNumber()
+		this.#numbers.remainList = remains.toSpliced(index, 1)
+		this.#numbers.historyList = [...this.#numbers.historyList, number]
+		bingoNumber.textContent = this.#zeroPad(number)
+		this.#addHistory(number)
+		this.#play(cymbals)
 	}
 
-	rouletteButtonAction = async (): Promise<void> => {
-		if (this.#isStarted) {
-			this.#chooseNumber()
-			return
-		}
-		this.#startButton.textContent = this.#stopText
-		this.#startButton.setAttribute("aria-pressed", "true")
+	async rouletteButtonAction(): Promise<void> {
+		if (this.#isStarted) return this.#chooseNumber()
 
-		this.#cymbals.pause()
-		this.#drum.currentTime = 0
-		void this.#drum.play().catch((e: unknown) => {
-			if (e instanceof Error) console.error(e.name, e.message, e.stack)
-		})
+		const {bingoNumber, drum, cymbals} = this.#elements
+		this.#setStarted(true)
+		cymbals.pause()
+		this.#play(drum)
 
-		this.#isStarted = true
-		try {
-			await this.#playRoulette()
-		} catch (e) {
-			if (e instanceof Error) console.error(e.name, e.message, e.stack)
+		while (this.#isStarted && drum.currentTime < drum.duration) {
+			bingoNumber.textContent = this.#zeroPad(this.#pickNumber().number)
+			await new Promise(resolve => setTimeout(resolve, this.#rouletteInterval))
 		}
+		if (this.#isStarted) this.#chooseNumber()
 	}
 }
