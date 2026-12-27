@@ -18,7 +18,6 @@ updates:
     open-pull-requests-limit: 10
     pull-request-branch-name:
       separator: "_"
-    rebase-strategy: "auto"
     versioning-strategy: increase
   - package-ecosystem: "github-actions"
     schedule:
@@ -42,4 +41,3 @@ updates:
     open-pull-requests-limit: 10
     pull-request-branch-name:
       separator: "_"
-    rebase-strategy: "auto"

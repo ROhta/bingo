@@ -4,21 +4,12 @@ on:
   schedule:
     - cron: 0 22 * * 5
 
-# デフォルトシェルでパイプエラーを有効化
-defaults:
-  run:
-    shell: bash
-
-# ワークフローが複数起動したら自動キャンセル
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+permissions: {}
 
 jobs:
   monitoring:
     runs-on: ubuntu-latest
     timeout-minutes: 1
-    permissions: {}
     steps:
       - name: curl
         env:

@@ -3,10 +3,7 @@ on:
   schedule:
     - cron: "0 0 1 * *"
 
-# ワークフローが複数起動したら自動キャンセル
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+permissions: {}
 
 jobs:
   close-issues:
