@@ -14,12 +14,8 @@ on:
     branches:
       - main
 
-# デフォルトシェルでパイプエラーを有効化
-defaults:
-  run:
-    shell: bash
+permissions: {}
 
-# ワークフローが複数起動したら自動キャンセル
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true

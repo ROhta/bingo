@@ -1,19 +1,24 @@
-node_modules/
-
-# Vite+ 生成物
-vite.config.ts.timestamp-*
-.vite/
-.vitest/
 src/js/*
-*.tsbuildinfo
 .vscode/settings.json
 .vscode/chrome-debug-profile/
 .vscode/edge-debug-profile/
 .idea/*
 .claude/
-.DS_Store
 
 # >>> apm-config: この範囲は ROhta/apm-config から同期する。リポジトリ固有の行は範囲の外に書く
+# 依存、ビルドとテストの一時ファイル、端末ごとの設定
+node_modules/
+coverage/
+*.log
+*.tsbuildinfo
+vite.config.ts.timestamp-*
+.vite/
+.vitest/
+.DS_Store
+.env
+.env.*
+!.env.example
+mise.local.toml
 # APM の生成物（apm install / apm compile で再生成する）
 apm_modules/
 AGENTS.md
