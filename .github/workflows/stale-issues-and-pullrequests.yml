@@ -13,4 +13,4 @@ jobs:
     permissions:
       issues: write
       pull-requests: write
-    uses: ROhta/apm-config/.github/workflows/reusable-stale.yml@d9acfd6e44e473b4a84aab1bd569592bec21fe6b
+    uses: ROhta/apm-config/.github/workflows/reusable-stale.yml@230cb15b4e3262a38d11835be7193e08b9db8224

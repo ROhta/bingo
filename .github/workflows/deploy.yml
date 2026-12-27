@@ -38,13 +38,13 @@ jobs:
         run: |
           set -x
           docker run --rm -v "$(pwd):$(pwd)" -w "$(pwd)" rhysd/actionlint:1.7.12
-      - uses: ROhta/apm-config/.github/actions/setup-node-pnpm@d9acfd6e44e473b4a84aab1bd569592bec21fe6b
+      - uses: ROhta/apm-config/.github/actions/setup-node-pnpm@230cb15b4e3262a38d11835be7193e08b9db8224
       - name: Build
         run: pnpm run build
       - name: Clean Up
         run: rm -r src/ts
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: "src/"
   Deploy:

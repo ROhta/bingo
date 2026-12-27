@@ -11,14 +11,14 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: ROhta/apm-config/.github/actions/dependency-review@d9acfd6e44e473b4a84aab1bd569592bec21fe6b
+      - uses: ROhta/apm-config/.github/actions/dependency-review@230cb15b4e3262a38d11835be7193e08b9db8224
   Build-Check:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     permissions: {}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: ROhta/apm-config/.github/actions/setup-node-pnpm@d9acfd6e44e473b4a84aab1bd569592bec21fe6b
+      - uses: ROhta/apm-config/.github/actions/setup-node-pnpm@230cb15b4e3262a38d11835be7193e08b9db8224
       - name: Check
         run: pnpm run check
       - name: Build
@@ -29,4 +29,4 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: ROhta/apm-config/.github/workflows/reusable-dependabot-merge.yml@81783b4a94bc70cb020abfa9a6b3037fc46c5550
+    uses: ROhta/apm-config/.github/workflows/reusable-dependabot-merge.yml@230cb15b4e3262a38d11835be7193e08b9db8224
