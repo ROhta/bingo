@@ -29,7 +29,7 @@ export default class NumberList {
 			ret = JSON.parse(localStorage.getItem(key) ?? "null")
 			if (!Array.isArray(ret)) return []
 			if (!ret.every(this.#isBingoNumber)) throw new Error("The array contains invalid Bingo numbers in the localStorage!")
-		} catch (e: unknown) {
+		} catch (e) {
 			if (e instanceof Error) throw new Error(e.message, {cause: e})
 		}
 		return ret

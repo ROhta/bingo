@@ -1,4 +1,4 @@
-import NumberList from "./numberList.js"
+import NumberList from "./numberList.ts"
 
 // 固定値は予めメンバ変数として保持する
 export default class DomManipulation {
@@ -35,7 +35,7 @@ export default class DomManipulation {
 		if (this.#numbers.remainList.length === 0 && this.#numbers.historyList.length === 0) {
 			this.#numbers.resetLists()
 		} else {
-			this.#numbers.historyList.forEach((n: number) => this.#addHistory(n))
+			for (const n of this.#numbers.historyList) this.#addHistory(n)
 		}
 	}
 
@@ -71,12 +71,8 @@ export default class DomManipulation {
 		const i = this.#numbers.generateRandomNumber(remains.length)
 		const choosedNumber = remains[i]
 		if (typeof choosedNumber === "number") {
-			remains.splice(i, 1)
-			this.#numbers.remainList = remains
-
-			const histories = this.#numbers.historyList
-			histories.push(choosedNumber)
-			this.#numbers.historyList = histories
+			this.#numbers.remainList = remains.toSpliced(i, 1)
+			this.#numbers.historyList = [...this.#numbers.historyList, choosedNumber]
 
 			this.#bingoNumber.textContent = this.#zeroPad(choosedNumber)
 			this.#addHistory(choosedNumber)
@@ -103,7 +99,7 @@ export default class DomManipulation {
 		if (!this.#isStarted) return
 		try {
 			this.#chooseNumber()
-		} catch (e: unknown) {
+		} catch (e) {
 			if (e instanceof Error) throw new Error(e.message, {cause: e})
 		}
 	}
@@ -125,7 +121,7 @@ export default class DomManipulation {
 		this.#isStarted = true
 		try {
 			await this.#playRoulette()
-		} catch (e: unknown) {
+		} catch (e) {
 			if (e instanceof Error) console.error(e.name, e.message, e.stack)
 		}
 	}
