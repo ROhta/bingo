@@ -1,4 +1,4 @@
-# pnpm 11 の設定（単一パッケージだが pnpm はこのファイルで下記を管理する）。
+# pnpm の設定（単一パッケージだが pnpm はこのファイルで下記を管理する）。
 # allowBuilds: 依存の postinstall ビルドスクリプト実行可否（既定はブロック）。
 #   esbuild は vite-plus（vitest）が使う native バイナリのビルドに必要なため許可する。
 allowBuilds:
