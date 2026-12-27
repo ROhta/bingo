@@ -1,0 +1,12 @@
+name: tmp-meta
+on:
+  push:
+    branches: [claude/project-thread-iuxyyk]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - run: echo ok
+      - if: github.event_name == 'never'
+        uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3.1.0

@@ -1,0 +1,11 @@
+name: tmp-stale
+on:
+  push:
+    branches: [claude/project-thread-iuxyyk]
+jobs:
+  t:
+    if: false
+    permissions:
+      issues: write
+      pull-requests: write
+    uses: ROhta/apm-config/.github/workflows/reusable-stale.yml@d9acfd6e44e473b4a84aab1bd569592bec21fe6b

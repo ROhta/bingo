@@ -1,0 +1,10 @@
+name: tmp-merge
+on:
+  push:
+    branches: [claude/project-thread-iuxyyk]
+jobs:
+  t:
+    permissions:
+      contents: write
+      pull-requests: write
+    uses: ROhta/apm-config/.github/workflows/reusable-dependabot-merge.yml@d9acfd6e44e473b4a84aab1bd569592bec21fe6b
