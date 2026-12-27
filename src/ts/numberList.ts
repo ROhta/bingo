@@ -32,8 +32,13 @@ export default class NumberList {
 	#save = (key: string, list: number[]): void => localStorage.setItem(key, JSON.stringify(list))
 
 	generateRandomNumber = (n: number): number => {
-		const [random = 0] = crypto.getRandomValues(new Uint32Array(1))
-		return Math.floor((random / 2 ** 32) * n)
+		// n の倍数に収まらない値は引き直し、余りの偏りを防ぐ
+		const limit = 2 ** 32 - (2 ** 32 % n)
+		let random: number
+		do {
+			;[random = 0] = crypto.getRandomValues(new Uint32Array(1))
+		} while (random >= limit)
+		return random % n
 	}
 
 	resetLists(): void {
