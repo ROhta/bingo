@@ -1,4 +1,4 @@
-import DomManipulation from "./domManipulation.js"
+import DomManipulation from "./domManipulation.ts"
 
 const queryAs = <T extends Element>(selector: string, ctor: abstract new (...args: never[]) => T): T | null => {
 	const el = document.querySelector(selector)
@@ -21,7 +21,7 @@ if (bingoNumber && startButton && historyDisplay && drum && cymbals && resetDial
 	startButton.addEventListener("click", async (): Promise<void> => {
 		try {
 			await doms.rouletteButtonAction()
-		} catch (e: unknown) {
+		} catch (e) {
 			if (e instanceof Error) console.error(e.name, e.message, e.stack)
 		}
 	})

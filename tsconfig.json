@@ -1,9 +1,8 @@
 {
-	"compileOnSave": true,
 	"extends": "@tsconfig/strictest/tsconfig.json",
 	"compilerOptions": {
-		"target": "es2022",
-		"module": "es2022",
+		"target": "es2025",
+		"module": "esnext",
 		"moduleResolution": "bundler",
 		"rootDir": "./src/ts",
 		"outDir": "src/js",
@@ -13,13 +12,10 @@
 		"removeComments": true,
 		"noEmitOnError": true,
 		"resolveJsonModule": true,
-		"experimentalDecorators": true,
 		"erasableSyntaxOnly": true,
 		"verbatimModuleSyntax": true,
+		"rewriteRelativeImportExtensions": true,
 		"isolatedDeclarations": true,
-		"noUncheckedSideEffectImports": true,
-		"forceConsistentCasingInFileNames": true,
-		"useDefineForClassFields": true,
 		"allowJs": false,
 		"moduleDetection": "force"
 	},
