@@ -23,3 +23,10 @@ jobs:
         run: pnpm run check
       - name: Build
         run: pnpm run build
+  # 必須チェックを設定していないため、検証ジョブの成功を needs で待ってから自動マージする
+  Auto-merge:
+    needs: [Dependency-Review, Build-Check]
+    permissions:
+      contents: write
+      pull-requests: write
+    uses: ROhta/apm-config/.github/workflows/reusable-dependabot-merge.yml@81783b4a94bc70cb020abfa9a6b3037fc46c5550
