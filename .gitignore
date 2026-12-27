@@ -1,4 +1,9 @@
 node_modules/
+
+# Vite+ 生成物
+vite.config.ts.timestamp-*
+.vite/
+.vitest/
 src/js/*
 *.tsbuildinfo
 .vscode/settings.json

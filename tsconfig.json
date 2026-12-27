@@ -4,8 +4,7 @@
 	"compilerOptions": {
 		"target": "es2022",
 		"module": "es2022",
-		"moduleResolution": "node",
-		"ignoreDeprecations": "6.0",
+		"moduleResolution": "bundler",
 		"rootDir": "./src/ts",
 		"outDir": "src/js",
 		"sourceMap": true,

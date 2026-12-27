@@ -19,60 +19,20 @@
 		"build": "pnpm exec tsc -b",
 		"watch": "pnpm exec tsc -b -w",
 		"clean": "pnpm exec tsc -b --clean",
+		"typecheck": "vp check --no-fmt --no-lint",
+		"check": "vp check",
+		"lint": "vp lint .",
+		"format": "vp fmt .",
+		"format:check": "vp fmt --check .",
 		"copilot": "copilot",
 		"serve": "pnpm exec http-server -p 62800 -o src/index.html -s",
-		"prepare": "husky"
-	},
-	"husky": {
-		"hooks": {
-			"pre-commit": "lint-staged"
-		}
-	},
-	"lint-staged": {
-		"*.{ts,mjs,cjs}": [
-			"pnpm exec eslint --fix",
-			"pnpm exec prettier --write"
-		],
-		"*.{html,css,json,md}": [
-			"pnpm exec prettier --write"
-		],
-		"!(pnpm-lock).{yml,yaml}": [
-			"pnpm exec prettier --write"
-		]
-	},
-	"prettier": {
-		"printWidth": 1000,
-		"tabWidth": 2,
-		"useTabs": true,
-		"semi": false,
-		"singleQuote": false,
-		"quoteProps": "as-needed",
-		"trailingComma": "all",
-		"bracketSpacing": false,
-		"bracketSameLine": false,
-		"arrowParens": "avoid",
-		"requirePragma": false,
-		"insertPragma": false,
-		"proseWrap": "always",
-		"htmlWhitespaceSensitivity": "css",
-		"singleAttributePerLine": false,
-		"embeddedLanguageFormatting": "auto",
-		"objectWrap": "preserve",
-		"experimentalOperatorPosition": "end",
-		"endOfLine": "lf"
+		"prepare": "vp config"
 	},
 	"devDependencies": {
-		"@eslint/js": "^10.0.1",
 		"@github/copilot": "^1.0.129",
 		"@tsconfig/strictest": "^2.0.9",
-		"eslint": "^10.17.0",
-		"eslint-config-prettier": "^10.2.0",
-		"globals": "^17.15.1",
 		"http-server": "^14.1.1",
-		"husky": "^9.1.7",
-		"lint-staged": "^17.7.1",
-		"prettier": "^3.10.3",
-		"typescript": "^6.0.3",
-		"typescript-eslint": "^8.77.0"
+		"typescript": "^7.1.2",
+		"vite-plus": "catalog:"
 	}
 }

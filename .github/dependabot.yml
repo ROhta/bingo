@@ -13,8 +13,6 @@ updates:
         update-types:
           - "version-update:semver-patch"
           - "version-update:semver-minor"
-      - dependency-name: "typescript"
-        versions: ["7.x"]
     labels:
       - "dependencies"
     open-pull-requests-limit: 10
